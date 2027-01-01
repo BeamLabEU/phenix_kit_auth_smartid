@@ -1,0 +1,877 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n>1);\n"
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:404
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:419
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:415
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:413
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:428
+#, elixir-autogen, elixir-format
+msgid "Back to sign in"
+msgstr "Retour à la connexion"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:985
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:351
+#, elixir-autogen, elixir-format
+msgid "Open the Smart-ID app on your phone."
+msgstr "Ouvrez l'application Smart-ID sur votre téléphone."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:986
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:352
+#, elixir-autogen, elixir-format
+msgid "Scan the code above and confirm with your PIN."
+msgstr "Scannez le code ci-dessus et confirmez avec votre code PIN."
+
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:323
+#, elixir-autogen, elixir-format
+msgid "Show QR code"
+msgstr "Afficher le code QR"
+
+#: lib/phoenix_kit_auth_smartid/web/flow.ex:202
+#, elixir-autogen, elixir-format
+msgid "Sign in to %{host}"
+msgstr "Se connecter à %{host}"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:317
+#, elixir-autogen, elixir-format
+msgid "Smart-ID not connected"
+msgstr "Smart-ID non associé"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:77
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:392
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:405
+#, elixir-autogen, elixir-format
+msgid "Try again"
+msgstr "Réessayer"
+
+#: lib/phoenix_kit_auth_smartid.ex:76
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:302
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:103
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:106
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:108
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:842
+#, elixir-autogen, elixir-format
+msgid "Smart-ID"
+msgstr "Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1058
+#, elixir-autogen, elixir-format
+msgid "Connect Smart-ID"
+msgstr "Associer Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:816
+#, elixir-autogen, elixir-format
+msgid "Connect your Smart-ID to sign in with it instead of a password."
+msgstr "Associez votre Smart-ID pour vous connecter avec lui au lieu d'un mot de passe."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:954
+#, elixir-autogen, elixir-format
+msgid "Connected %{date}"
+msgstr "Associé le %{date}"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:824
+#, elixir-autogen, elixir-format
+msgid "No Smart-ID is connected to your account."
+msgstr "Aucun Smart-ID n'est associé à votre compte."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:872
+#, elixir-autogen, elixir-format
+msgid "Profile Settings"
+msgstr "Paramètres du profil"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:967
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1140
+#, elixir-autogen, elixir-format
+msgid "Remove"
+msgstr "Supprimer"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:828
+#, elixir-autogen, elixir-format
+msgid "Remove Smart-ID"
+msgstr "Supprimer Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:135
+#, elixir-autogen, elixir-format
+msgid "Smart-ID cannot be changed while you are signed in as someone else."
+msgstr "Smart-ID ne peut pas être modifié lorsque vous êtes connecté en tant que quelqu'un d'autre."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:175
+#, elixir-autogen, elixir-format
+msgid "Smart-ID cannot be connected to this account."
+msgstr "Smart-ID ne peut pas être associé à ce compte."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:91
+#, elixir-autogen, elixir-format
+msgid "Smart-ID connected to your account."
+msgstr "Smart-ID a été associé à votre compte."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:805
+#, elixir-autogen, elixir-format
+msgid "Smart-ID removed."
+msgstr "Smart-ID supprimé."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:228
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was connected to your account"
+msgstr "Smart-ID a été associé à votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:127
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was connected to your account (%{time})."
+msgstr "Smart-ID a été associé à votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:230
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was connected to your account at %{time}.\n\nIf this was not you, sign in, remove it here and change your password:\n%{url}"
+msgstr "Smart-ID a été associé à votre compte le %{time}.\n"
+"\n"
+"Si ce n'était pas vous, connectez-vous, supprimez-le ici et changez votre mot de passe :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:240
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was removed from your account"
+msgstr "Smart-ID a été supprimé de votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:130
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was removed from your account (%{time})."
+msgstr "Smart-ID a été supprimé de votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:242
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was removed from your account at %{time}.\n\nIf this was not you, sign in and change your password:\n%{url}"
+msgstr "Smart-ID a été supprimé de votre compte le %{time}.\n"
+"\n"
+"Si ce n'était pas vous, connectez-vous et changez votre mot de passe :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:808
+#, elixir-autogen, elixir-format
+msgid "That Smart-ID no longer exists."
+msgstr "Ce Smart-ID n'existe plus."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:99
+#, elixir-autogen, elixir-format
+msgid "This Smart-ID is already connected to your account. Its details were updated."
+msgstr "Ce Smart-ID est déjà associé à votre compte. Ses informations ont été mises à jour."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:145
+#, elixir-autogen, elixir-format
+msgid "To connect Smart-ID, sign out and sign in again, then come back here within %{minutes} minutes. This keeps someone who finds your device unlocked from connecting an identity of their own."
+msgstr "Pour associer Smart-ID, déconnectez-vous, reconnectez-vous, puis revenez ici dans les %{minutes} minutes. Ainsi, personne ne peut associer sa propre identité depuis votre appareil laissé déverrouillé."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:832
+#, elixir-autogen, elixir-format
+msgid "You will not be able to sign in with this Smart-ID any more."
+msgstr "Vous ne pourrez plus vous connecter avec ce Smart-ID."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:956
+#, elixir-autogen, elixir-format
+msgid "last used %{date}"
+msgstr "dernière utilisation le %{date}"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:252
+#, elixir-autogen, elixir-format
+msgid "An administrator removed Smart-ID from your account"
+msgstr "Un administrateur a supprimé Smart-ID de votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:133
+#, elixir-autogen, elixir-format
+msgid "An administrator removed Smart-ID from your account (%{time})."
+msgstr "Un administrateur a supprimé Smart-ID de votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:254
+#, elixir-autogen, elixir-format
+msgid "An administrator removed Smart-ID from your account at %{time}.\n\nIf you did not expect this, contact the administrators of the site. You can connect Smart-ID again here:\n%{url}"
+msgstr "Un administrateur a supprimé Smart-ID de votre compte le %{time}.\n"
+"\n"
+"Si vous ne vous y attendiez pas, contactez les administrateurs du site. Vous pouvez associer de nouveau Smart-ID ici :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/web/flow.ex:197
+#, elixir-autogen, elixir-format
+msgid "Connect Smart-ID to %{host}"
+msgstr "Associer Smart-ID à %{host}"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1001
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:370
+#, elixir-autogen, elixir-format
+msgid "Open Smart-ID app"
+msgstr "Ouvrir l'application Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:380
+#, elixir-autogen, elixir-format
+msgid "Smart-ID has answered. Continue in the tab the Smart-ID app opened. If no tab opened, try again."
+msgstr "Smart-ID a répondu. Poursuivez dans l'onglet ouvert par l'application Smart-ID. Si aucun onglet ne s'est ouvert, réessayez."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:990
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:356
+#, elixir-autogen, elixir-format
+msgid "Using this device? Open the Smart-ID app directly."
+msgstr "Vous utilisez cet appareil ? Ouvrez directement l'application Smart-ID."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:222
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:226
+#, elixir-autogen, elixir-format
+msgid "Check your mailbox"
+msgstr "Vérifiez votre boîte mail"
+
+#: lib/phoenix_kit_auth_smartid/registration_mails.ex:107
+#, elixir-autogen, elixir-format
+msgid "Confirm your e-mail address to create your account"
+msgstr "Confirmez votre adresse e-mail pour créer votre compte"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:192
+#, elixir-autogen, elixir-format
+msgid "E-mail address"
+msgstr "Adresse e-mail"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:376
+#, elixir-autogen, elixir-format
+msgid "Please enter a valid e-mail address."
+msgstr "Veuillez saisir une adresse e-mail valide."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:199
+#, elixir-autogen, elixir-format
+msgid "Send the link"
+msgstr "Envoyer le lien"
+
+#: lib/phoenix_kit_auth_smartid/registration_mails.ex:142
+#, elixir-autogen, elixir-format
+msgid "Someone tried to sign up with your address using Smart-ID"
+msgstr "Quelqu'un a essayé de s'inscrire avec votre adresse via Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/registration_mails.ex:144
+#, elixir-autogen, elixir-format
+msgid "Someone who verified as %{name} with Smart-ID tried to use this address to sign up. No account was created and nothing was connected.\n\nIf that was you, sign in and connect Smart-ID in your profile:\n%{url}\n\nIf it was not you, you can ignore this message."
+msgstr "Quelqu'un qui s'est identifié avec Smart-ID sous le nom de %{name} a essayé d'utiliser cette adresse pour s'inscrire. Aucun compte n'a été créé et rien n'a été associé.\n"
+"\n"
+"Si c'était vous, connectez-vous et associez Smart-ID dans votre profil :\n"
+"%{url}\n"
+"\n"
+"Si ce n'était pas vous, vous pouvez ignorer ce message."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:379
+#, elixir-autogen, elixir-format
+msgid "This e-mail domain cannot receive mail. Please check the address."
+msgstr "Ce domaine de messagerie ne peut pas recevoir de courrier. Veuillez vérifier l'adresse."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:348
+#, elixir-autogen, elixir-format
+msgid "This link did not work"
+msgstr "Ce lien n'a pas fonctionné"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:382
+#, elixir-autogen, elixir-format
+msgid "Too many attempts. Please try again later."
+msgstr "Trop de tentatives. Veuillez réessayer plus tard."
+
+#: lib/phoenix_kit_auth_smartid/registration_mails.ex:155
+#, elixir-autogen, elixir-format
+msgid "an unnamed person"
+msgstr "une personne sans nom"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:216
+#, elixir-autogen, elixir-format
+msgid "An administrator removed Mobile-ID from your account"
+msgstr "Un administrateur a supprimé Mobile-ID de votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:142
+#, elixir-autogen, elixir-format
+msgid "An administrator removed Mobile-ID from your account (%{time})."
+msgstr "Un administrateur a supprimé Mobile-ID de votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:218
+#, elixir-autogen, elixir-format
+msgid "An administrator removed Mobile-ID from your account at %{time}.\n\nIf you did not expect this, contact the administrators of the site. You can connect Mobile-ID again here:\n%{url}"
+msgstr "Un administrateur a supprimé Mobile-ID de votre compte le %{time}.\n"
+"\n"
+"Si vous ne vous y attendiez pas, contactez les administrateurs du site. Vous pouvez associer de nouveau Mobile-ID ici :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:429
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:859
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:438
+#, elixir-autogen, elixir-format
+msgid "Cancel"
+msgstr "Annuler"
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:381
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1024
+#, elixir-autogen, elixir-format
+msgid "Check your phone. Confirm the request only if it shows this verification code:"
+msgstr "Regardez votre téléphone. Ne confirmez la demande que si elle affiche ce code de vérification :"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1102
+#, elixir-autogen, elixir-format
+msgid "Connect Mobile-ID"
+msgstr "Associer Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:819
+#, elixir-autogen, elixir-format
+msgid "Connect your Mobile-ID to sign in with it instead of a password."
+msgstr "Associez votre Mobile-ID pour vous connecter avec lui au lieu d'un mot de passe."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:822
+#, elixir-autogen, elixir-format
+msgid "Connect your Smart-ID or Mobile-ID to sign in with it instead of a password."
+msgstr "Associez votre Smart-ID ou Mobile-ID pour vous connecter avec lui au lieu d'un mot de passe."
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:322
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1071
+#, elixir-autogen, elixir-format
+msgid "Enter your phone number with the country prefix and your personal code. A request will arrive on your phone."
+msgstr "Saisissez votre numéro de téléphone avec l'indicatif du pays et votre code personnel. Une demande arrivera sur votre téléphone."
+
+#: lib/phoenix_kit_auth_smartid.ex:110
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:301
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:101
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:840
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID"
+msgstr "Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:132
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID cannot be changed while you are signed in as someone else."
+msgstr "Mobile-ID ne peut pas être modifié lorsque vous êtes connecté en tant que quelqu'un d'autre."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:172
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID cannot be connected to this account."
+msgstr "Mobile-ID ne peut pas être associé à ce compte."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:90
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID connected to your account."
+msgstr "Mobile-ID a été associé à votre compte."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:804
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID removed."
+msgstr "Mobile-ID supprimé."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:192
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was connected to your account"
+msgstr "Mobile-ID a été associé à votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:136
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was connected to your account (%{time})."
+msgstr "Mobile-ID a été associé à votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:194
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was connected to your account at %{time}.\n\nIf this was not you, sign in, remove it here and change your password:\n%{url}"
+msgstr "Mobile-ID a été associé à votre compte le %{time}.\n"
+"\n"
+"Si ce n'était pas vous, connectez-vous, supprimez-le ici et changez votre mot de passe :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:204
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was removed from your account"
+msgstr "Mobile-ID a été supprimé de votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:139
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was removed from your account (%{time})."
+msgstr "Mobile-ID a été supprimé de votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:206
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was removed from your account at %{time}.\n\nIf this was not you, sign in and change your password:\n%{url}"
+msgstr "Mobile-ID a été supprimé de votre compte le %{time}.\n"
+"\n"
+"Si ce n'était pas vous, connectez-vous et changez votre mot de passe :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:825
+#, elixir-autogen, elixir-format
+msgid "No Smart-ID or Mobile-ID is connected to your account."
+msgstr "Ni Smart-ID ni Mobile-ID n'est associé à votre compte."
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:342
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1088
+#, elixir-autogen, elixir-format
+msgid "Personal code"
+msgstr "Code personnel"
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:328
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1074
+#, elixir-autogen, elixir-format
+msgid "Phone number"
+msgstr "Numéro de téléphone"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:829
+#, elixir-autogen, elixir-format
+msgid "Remove identity"
+msgstr "Supprimer l'identité"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:102
+#, elixir-autogen, elixir-format
+msgid "Smart-ID / Mobile-ID"
+msgstr "Smart-ID / Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:807
+#, elixir-autogen, elixir-format
+msgid "That Mobile-ID no longer exists."
+msgstr "Ce Mobile-ID n'existe plus."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:96
+#, elixir-autogen, elixir-format
+msgid "This Mobile-ID is already connected to your account. Its details were updated."
+msgstr "Ce Mobile-ID est déjà associé à votre compte. Ses informations ont été mises à jour."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:138
+#, elixir-autogen, elixir-format
+msgid "To connect Mobile-ID, sign out and sign in again, then come back here within %{minutes} minutes. This keeps someone who finds your device unlocked from connecting an identity of their own."
+msgstr "Pour associer Mobile-ID, déconnectez-vous, reconnectez-vous, puis revenez ici dans les %{minutes} minutes. Ainsi, personne ne peut associer sa propre identité depuis votre appareil laissé déverrouillé."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:836
+#, elixir-autogen, elixir-format
+msgid "You will not be able to sign in with this identity, by Smart-ID or Mobile-ID, any more."
+msgstr "Vous ne pourrez plus vous connecter avec cette identité, ni par Smart-ID ni par Mobile-ID."
+
+#: lib/phoenix_kit_auth_smartid/web/sign_in.ex:243
+#, elixir-autogen, elixir-format
+msgid "Signed in with Mobile-ID."
+msgstr "Connecté avec Mobile-ID."
+
+#: lib/phoenix_kit_auth_smartid/web/sign_in.ex:246
+#, elixir-autogen, elixir-format
+msgid "Signed in with Smart-ID."
+msgstr "Connecté avec Smart-ID."
+
+#: lib/phoenix_kit_auth_smartid/web/register_controller.ex:166
+#, elixir-autogen, elixir-format
+msgid "Cancelled. No account was created."
+msgstr "Annulé. Aucun compte n'a été créé."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:228
+#, elixir-autogen, elixir-format
+msgid "If this address can be used, we have sent it a message. Open the link in it in this browser. If nothing arrives within a few minutes, start the sign-in again."
+msgstr "Si cette adresse peut être utilisée, nous lui avons envoyé un message. Ouvrez le lien qu'il contient dans ce navigateur. Si rien n'arrive en quelques minutes, relancez la connexion."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:316
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID not connected"
+msgstr "Mobile-ID non associé"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:264
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was used to sign in to your account"
+msgstr "Mobile-ID a été utilisé pour se connecter à votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:152
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was used to sign in to your account for the first time (%{time})."
+msgstr "Mobile-ID a été utilisé pour la première fois pour se connecter à votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:266
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was used to sign in to your account for the first time, at %{time}. The account is connected to the identity of your Smart-ID, and Mobile-ID proves the same identity.\n\nIf this was not you, sign in, remove the identity here and change your password:\n%{url}"
+msgstr "Mobile-ID a été utilisé pour la première fois le %{time} pour se connecter à votre compte. Le compte est associé à l'identité de votre Smart-ID, et Mobile-ID prouve la même identité.\n"
+"\n"
+"Si ce n'était pas vous, connectez-vous, supprimez l'identité ici et changez votre mot de passe :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:399
+#, elixir-autogen, elixir-format
+msgid "Not you? Cancel"
+msgstr "Ce n'est pas vous ? Annuler"
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:371
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:785
+#, elixir-autogen, elixir-format
+msgid "Sending the request to your phone…"
+msgstr "Envoi de la demande à votre téléphone…"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:276
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was used to sign in to your account"
+msgstr "Smart-ID a été utilisé pour se connecter à votre compte"
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:146
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was used to sign in to your account for the first time (%{time})."
+msgstr "Smart-ID a été utilisé pour la première fois pour se connecter à votre compte (%{time})."
+
+#: lib/phoenix_kit_auth_smartid/link_notices.ex:278
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was used to sign in to your account for the first time, at %{time}. The account is connected to the identity of your Mobile-ID, and Smart-ID proves the same identity.\n\nIf this was not you, sign in, remove the identity here and change your password:\n%{url}"
+msgstr "Smart-ID a été utilisé pour la première fois le %{time} pour se connecter à votre compte. Le compte est associé à l'identité de votre Mobile-ID, et Smart-ID prouve la même identité.\n"
+"\n"
+"Si ce n'était pas vous, connectez-vous, supprimez l'identité ici et changez votre mot de passe :\n"
+"%{url}"
+
+#: lib/phoenix_kit_auth_smartid/registration_mails.ex:130
+#, elixir-autogen, elixir-format
+msgid "Someone tried to sign up with your address using Mobile-ID"
+msgstr "Quelqu'un a essayé de s'inscrire avec votre adresse via Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/registration_mails.ex:132
+#, elixir-autogen, elixir-format
+msgid "Someone who verified as %{name} with Mobile-ID tried to use this address to sign up. No account was created and nothing was connected.\n\nIf that was you, sign in and connect Mobile-ID in your profile:\n%{url}\n\nIf it was not you, you can ignore this message."
+msgstr "Quelqu'un qui s'est identifié avec Mobile-ID sous le nom de %{name} a essayé d'utiliser cette adresse pour s'inscrire. Aucun compte n'a été créé et rien n'a été associé.\n"
+"\n"
+"Si c'était vous, connectez-vous et associez Mobile-ID dans votre profil :\n"
+"%{url}\n"
+"\n"
+"Si ce n'était pas vous, vous pouvez ignorer ce message."
+
+#: lib/phoenix_kit_auth_smartid/signals.ex:110
+#, elixir-autogen, elixir-format
+msgid "%{methods}: certificates of SK bundled with the module expire soon or have expired, the first on %{date} (%{environment}). Without an update of the module the sign-in will stop. The settings page lists the certificates."
+msgstr "%{methods} : des certificats de SK fournis avec le module expirent bientôt ou ont déjà expiré, le premier le %{date} (%{environment}). Sans mise à jour du module, la connexion cessera de fonctionner. La page des paramètres liste les certificats."
+
+#: lib/phoenix_kit_auth_smartid/signals.ex:147
+#, elixir-autogen, elixir-format
+msgid "%{method}: sign-in is switched off until tomorrow (UTC), because the daily limit of %{cap} sessions is used up (%{environment})."
+msgstr "%{method} : la connexion est désactivée jusqu'à demain (UTC), car la limite quotidienne de %{cap} sessions est atteinte (%{environment})."
+
+#: lib/phoenix_kit_auth_smartid/signals.ex:156
+#, elixir-autogen, elixir-format
+msgid "demo"
+msgstr "démo"
+
+#: lib/phoenix_kit_auth_smartid/signals.ex:155
+#, elixir-autogen, elixir-format
+msgid "production"
+msgstr "production"
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:786
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:336
+#, elixir-autogen, elixir-format
+msgid "Preparing the QR code…"
+msgstr "Préparation du code QR…"
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:65
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:308
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:369
+#, elixir-autogen, elixir-format
+msgid "Continue with Mobile-ID"
+msgstr "Continuer avec Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:370
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:66
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:307
+#, elixir-autogen, elixir-format
+msgid "Continue with Smart-ID"
+msgstr "Continuer avec Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:233
+#, elixir-autogen, elixir-format
+msgid "Download it: \"Authentication certificate\""
+msgstr "Le télécharger : « Authentication certificate »"
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:119
+#, elixir-autogen, elixir-format
+msgid "It could not be checked whether Mobile-ID was connected. Reload the page and look at the list."
+msgstr "Impossible de vérifier si Mobile-ID a été associé. Rechargez la page et regardez la liste."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:125
+#, elixir-autogen, elixir-format
+msgid "It could not be checked whether Smart-ID was connected. Reload the page and look at the list."
+msgstr "Impossible de vérifier si Smart-ID a été associé. Rechargez la page et regardez la liste."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:791
+#, elixir-autogen, elixir-format
+msgid "It could not be checked whether it was removed. Reload the page and look at the list."
+msgstr "Impossible de vérifier si la suppression a eu lieu. Rechargez la page et regardez la liste."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:262
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID is not available right now. Sign in another way."
+msgstr "Mobile-ID n'est pas disponible pour le moment. Connectez-vous autrement."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:265
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID is not available right now. Try again later."
+msgstr "Mobile-ID n'est pas disponible pour le moment. Réessayez plus tard."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:801
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID was not removed. Try again."
+msgstr "Mobile-ID n'a pas été supprimé. Réessayez."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:101
+#, elixir-autogen, elixir-format
+msgid "Sign in another way"
+msgstr "Se connecter autrement"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:133
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:138
+#, elixir-autogen, elixir-format
+msgid "Smart-ID could not continue here"
+msgstr "Smart-ID ne peut pas continuer ici"
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:330
+#, elixir-autogen, elixir-format
+msgid "Smart-ID did not work. Try again."
+msgstr "Smart-ID n'a pas fonctionné. Réessayez."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:288
+#, elixir-autogen, elixir-format
+msgid "Smart-ID is not available right now. Sign in another way."
+msgstr "Smart-ID n'est pas disponible pour le moment. Connectez-vous autrement."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:291
+#, elixir-autogen, elixir-format
+msgid "Smart-ID is not available right now. Try again later."
+msgstr "Smart-ID n'est pas disponible pour le moment. Réessayez plus tard."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:802
+#, elixir-autogen, elixir-format
+msgid "Smart-ID was not removed. Try again."
+msgstr "Smart-ID n'a pas été supprimé. Réessayez."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:294
+#, elixir-autogen, elixir-format
+msgid "The request was cancelled in the Smart-ID app. You can try again."
+msgstr "La demande a été annulée dans l'application Smart-ID. Vous pouvez réessayer."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:297
+#, elixir-autogen, elixir-format
+msgid "The time to confirm in the Smart-ID app ran out. Try again."
+msgstr "Le délai de confirmation dans l'application Smart-ID est écoulé. Réessayez."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:276
+#, elixir-autogen, elixir-format
+msgid "This phone number or personal code cannot be used. Check the country prefix of the number and all 11 digits of the code."
+msgstr "Ce numéro de téléphone ou ce code personnel ne peut pas être utilisé. Vérifiez l'indicatif du pays et les 11 chiffres du code."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:269
+#, elixir-autogen, elixir-format
+msgid "A request is still open on your other device or tab: finish it there or cancel it."
+msgstr "Une demande est encore ouverte sur votre autre appareil ou dans un autre onglet : terminez-la là-bas ou annulez-la."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:913
+#, elixir-autogen, elixir-format
+msgid "Cancel the open request"
+msgstr "Annuler la demande ouverte"
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:356
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:114
+#, elixir-autogen, elixir-format
+msgid "Continue"
+msgstr "Continuer"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:176
+#, elixir-autogen, elixir-format
+msgid "Create a new account"
+msgstr "Créer un nouveau compte"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:178
+#, elixir-autogen, elixir-format
+msgid "Enter your e-mail address and we will send you a link that creates the account."
+msgstr "Saisissez votre adresse e-mail et nous vous enverrons un lien qui crée le compte."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:299
+#, elixir-autogen, elixir-format
+msgid "I already have an account"
+msgstr "J'ai déjà un compte"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:332
+#, elixir-autogen, elixir-format
+msgid "If you have an account here already, sign in to it another way and connect Mobile-ID in your profile."
+msgstr "Si vous avez déjà un compte ici, connectez-vous-y autrement et associez Mobile-ID dans votre profil."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:338
+#, elixir-autogen, elixir-format
+msgid "If you have an account here already, sign in to it another way and connect Smart-ID in your profile."
+msgstr "Si vous avez déjà un compte ici, connectez-vous-y autrement et associez Smart-ID dans votre profil."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:358
+#, elixir-autogen, elixir-format
+msgid "If you opened the link in another browser, copy it into the browser where you started. Otherwise it is not valid any more or cannot be used: start again from the log-in page, or sign in another way."
+msgstr "Si vous avez ouvert le lien dans un autre navigateur, copiez-le dans celui où vous avez commencé. Sinon, il n'est plus valable ou ne peut pas être utilisé : recommencez depuis la page de connexion ou connectez-vous autrement."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:364
+#, elixir-autogen, elixir-format
+msgid "No account was created yet. The link still works: open it again in a moment."
+msgstr "Aucun compte n'a encore été créé. Le lien fonctionne toujours : ouvrez-le à nouveau dans un instant."
+
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:318
+#, elixir-autogen, elixir-format
+msgid "On a computer, scan the code with the Smart-ID app on your phone. On a phone, open the app with the button under the code."
+msgstr "Sur un ordinateur, scannez le code avec l'application Smart-ID de votre téléphone. Sur un téléphone, ouvrez l'application avec le bouton sous le code."
+
+#: lib/phoenix_kit_auth_smartid/registration_mails.ex:109
+#, elixir-autogen, elixir-format
+msgid "Open this link in the browser where you started to create your account:\n%{url}\n\nThe link works once, and only in that browser. If you did not ask for it, ignore this message: nothing was created."
+msgstr ""
+"Pour créer votre compte, ouvrez ce lien dans le navigateur où vous avez commencé :\n"
+"%{url}\n"
+"\n"
+"Le lien ne fonctionne qu'une fois, et uniquement dans ce navigateur. Si vous ne l'avez pas demandé, ignorez ce message : rien n'a été créé."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:326
+#, elixir-autogen, elixir-format
+msgid "Sign in to it the way you usually do, then connect Mobile-ID in your profile."
+msgstr "Connectez-vous-y comme d'habitude, puis associez Mobile-ID dans votre profil."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:329
+#, elixir-autogen, elixir-format
+msgid "Sign in to it the way you usually do, then connect Smart-ID in your profile."
+msgstr "Connectez-vous-y comme d'habitude, puis associez Smart-ID dans votre profil."
+
+#: lib/phoenix_kit_auth_smartid/web/register_controller.ex:195
+#, elixir-autogen, elixir-format
+msgid "Sign in with your password or in another way. Then press \"Connect Mobile-ID\" on the page that opens."
+msgstr "Connectez-vous avec votre mot de passe ou autrement. Appuyez ensuite sur « Associer Mobile-ID » sur la page qui s'ouvre."
+
+#: lib/phoenix_kit_auth_smartid/web/register_controller.ex:201
+#, elixir-autogen, elixir-format
+msgid "Sign in with your password or in another way. Then press \"Connect Smart-ID\" on the page that opens."
+msgstr "Connectez-vous avec votre mot de passe ou autrement. Appuyez ensuite sur « Associer Smart-ID » sur la page qui s'ouvre."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:349
+#, elixir-autogen, elixir-format
+msgid "Something went wrong"
+msgstr "Un problème est survenu"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:347
+#, elixir-autogen, elixir-format
+msgid "The account was not created"
+msgstr "Le compte n'a pas été créé"
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:105
+#, elixir-autogen, elixir-format
+msgid "This Mobile-ID cannot be connected to your account. It may be connected to another account of yours: sign in there and remove it, or contact the site's administrator."
+msgstr "Ce Mobile-ID ne peut pas être associé à votre compte. Il est peut-être associé à un autre de vos comptes : connectez-vous-y et supprimez-le, ou contactez l'administrateur du site."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:320
+#, elixir-autogen, elixir-format
+msgid "This Mobile-ID is not connected to an account here yet."
+msgstr "Ce Mobile-ID n'est encore associé à aucun compte ici."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:111
+#, elixir-autogen, elixir-format
+msgid "This Smart-ID cannot be connected to your account. It may be connected to another account of yours: sign in there and remove it, or contact the site's administrator."
+msgstr "Ce Smart-ID ne peut pas être associé à votre compte. Il est peut-être associé à un autre de vos comptes : connectez-vous-y et supprimez-le, ou contactez l'administrateur du site."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:323
+#, elixir-autogen, elixir-format
+msgid "This Smart-ID is not connected to an account here yet."
+msgstr "Ce Smart-ID n'est encore associé à aucun compte ici."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:282
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID did not work. Check the phone number and the personal code, keep the phone on and in coverage, and enter PIN1 when it asks. If it keeps failing, wait ten minutes."
+msgstr "Mobile-ID n'a pas fonctionné. Vérifiez le numéro de téléphone et le code personnel, gardez le téléphone allumé et à portée du réseau, et saisissez le PIN1 quand il le demande. Si cela échoue encore, attendez dix minutes."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:310
+#, elixir-autogen, elixir-format
+msgid "This site does not accept Smart-ID accounts of this country."
+msgstr "Ce site n'accepte pas les comptes Smart-ID de ce pays."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:306
+#, elixir-autogen, elixir-format
+msgid "This site does not accept Smart-ID accounts of this country. Sign in another way."
+msgstr "Ce site n'accepte pas les comptes Smart-ID de ce pays. Connectez-vous autrement."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:259
+#, elixir-autogen, elixir-format
+msgid "You are signed in already."
+msgstr "Votre session est déjà ouverte."
+
+#: lib/phoenix_kit_auth_smartid/web/mobile_id_sign_in_live.ex:314
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:895
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:313
+#, elixir-autogen, elixir-format
+msgid "Demo mode: test identities only. Accounts that can open the admin area cannot use it."
+msgstr "Mode démo : identités de test uniquement. Les comptes qui ont accès à l'espace d'administration ne peuvent pas l'utiliser."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:153
+#, elixir-autogen, elixir-format
+msgid "In demo mode, accounts that can open the admin area cannot connect Mobile-ID. Use an ordinary account to try it."
+msgstr "En mode démo, les comptes qui ont accès à l'espace d'administration ne peuvent pas associer Mobile-ID. Pour l'essayer, utilisez un compte ordinaire."
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:159
+#, elixir-autogen, elixir-format
+msgid "In demo mode, accounts that can open the admin area cannot connect Smart-ID. Use an ordinary account to try it."
+msgstr "En mode démo, les comptes qui ont accès à l'espace d'administration ne peuvent pas associer Smart-ID. Pour l'essayer, utilisez un compte ordinaire."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:273
+#, elixir-autogen, elixir-format
+msgid "Open this page from the log-in page."
+msgstr "Ouvrez cette page depuis la page de connexion."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:368
+#, elixir-autogen, elixir-format
+msgid "Sign in"
+msgstr "Se connecter"
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:141
+#, elixir-autogen, elixir-format
+msgid "Smart-ID returned you to this browser, but the request was started in another browser or session, was cancelled, or its link was already used. If you are not done yet, start again in this browser: on the log-in page to sign in, in your profile to connect Smart-ID."
+msgstr "Smart-ID vous a ramené dans ce navigateur, mais la demande a été lancée dans un autre navigateur ou une autre session, a été annulée ou son lien a déjà été utilisé. Si vous n'avez pas terminé, recommencez dans ce navigateur : sur la page de connexion pour vous connecter, dans votre profil pour associer Smart-ID."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:982
+#: lib/phoenix_kit_auth_smartid/web/sign_in_live.ex:348
+#, elixir-autogen, elixir-format
+msgid "QR code for the Smart-ID app"
+msgstr "Code QR pour l'application Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:320
+#, elixir-autogen, elixir-format
+msgid "SK ID Solutions did not confirm this certificate. Try again, or ask SK ID Solutions."
+msgstr "SK ID Solutions n'a pas confirmé ce certificat. Réessayez ou adressez-vous à SK ID Solutions."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:314
+#, elixir-autogen, elixir-format
+msgid "SK ID Solutions says that this certificate is revoked. Look in the Smart-ID app or ask SK ID Solutions."
+msgstr "SK ID Solutions indique que ce certificat est révoqué. Regardez dans l'application Smart-ID ou adressez-vous à SK ID Solutions."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1041
+#, elixir-autogen, elixir-format
+msgid "Smart-ID has answered. Continue in the tab the Smart-ID app opened. If no tab opened, press \"Connect Smart-ID\" again."
+msgstr "Smart-ID a répondu. Poursuivez dans l'onglet ouvert par l'application Smart-ID. Si aucun onglet ne s'est ouvert, appuyez de nouveau sur « Associer Smart-ID »."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:325
+#, elixir-autogen, elixir-format
+msgid "The SK ID Solutions demo does not know this certificate. Download it, upload it to that demo, then try again."
+msgstr "La démo de SK ID Solutions ne connaît pas ce certificat. Téléchargez-le, téléversez-le dans cette démo, puis réessayez."
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:243
+#, elixir-autogen, elixir-format
+msgid "Upload it to the SK ID Solutions demo"
+msgstr "Le téléverser dans la démo de SK ID Solutions"
+
+#: lib/phoenix_kit_auth_smartid/web/reason.ex:301
+#, elixir-autogen, elixir-format
+msgid "Your Smart-ID account cannot be used. Look in the Smart-ID app or ask SK ID Solutions."
+msgstr "Votre compte Smart-ID ne peut pas être utilisé. Regardez dans l'application Smart-ID ou adressez-vous à SK ID Solutions."
+
+#: lib/phoenix_kit_auth_smartid/web/profile_live.ex:1127
+#, elixir-autogen, elixir-format
+msgid "Confirm the address"
+msgstr "Confirmer l'adresse"
+
+#: lib/phoenix_kit_auth_smartid/web/flow.ex:198
+#, elixir-autogen, elixir-format
+msgid "Connect to %{host}"
+msgstr "Associer à %{host}"
+
+#: lib/phoenix_kit_auth_smartid/web/link_words.ex:166
+#, elixir-autogen, elixir-format
+msgid "Confirm your e-mail address first. Then come back here to connect your identity."
+msgstr "Confirmez d'abord votre adresse e-mail. Revenez ensuite ici pour associer votre identité."
+
+#: lib/phoenix_kit_auth_smartid/web/pages.ex:352
+#, elixir-autogen, elixir-format
+msgid "The account could not be created: the time ran out, you left this step, the form was sent too often, or new accounts are not possible right now. Start again from the log-in page, or sign in another way."
+msgstr "Le compte n'a pas pu être créé : le délai est écoulé, vous avez quitté cette étape, le formulaire a été envoyé trop souvent ou la création de comptes n'est pas possible pour le moment. Recommencez depuis la page de connexion ou connectez-vous autrement."

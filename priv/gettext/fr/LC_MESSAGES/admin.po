@@ -1,0 +1,938 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n>1);\n"
+
+#: lib/phoenix_kit_auth_smartid.ex:248
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1365
+#, elixir-autogen, elixir-format
+msgid "Certificate countries"
+msgstr "Pays des certificats"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1541
+#, elixir-autogen, elixir-format
+msgid "Connected %{date}"
+msgstr "Associé le %{date}"
+
+#: lib/phoenix_kit_auth_smartid.ex:247
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1373
+#, elixir-autogen, elixir-format
+msgid "Daily cap of sessions (for each method)"
+msgstr "Plafond quotidien de sessions (pour chaque méthode)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1507
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1508
+#, elixir-autogen, elixir-format
+msgid "E-mail address"
+msgstr "Adresse e-mail"
+
+#: lib/phoenix_kit_auth_smartid.ex:239
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1190
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:257
+#, elixir-autogen, elixir-format
+msgid "Environment"
+msgstr "Environnement"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:883
+#, elixir-autogen, elixir-format
+msgid "Expires"
+msgstr "Expire"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:738
+#, elixir-autogen, elixir-format
+msgid "Give a name of 1 to 100 characters."
+msgstr "Indiquez un nom de 1 à 100 caractères."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:737
+#, elixir-autogen, elixir-format
+msgid "Give a whole number from 0 to 1000000."
+msgstr "Indiquez un nombre entier de 0 à 1000000."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:735
+#, elixir-autogen, elixir-format
+msgid "Give two-letter country codes, like EE, LV, LT."
+msgstr "Indiquez des codes de pays à deux lettres, comme EE, LV, LT."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:732
+#, elixir-autogen, elixir-format
+msgid "Hosts are written like shop.example."
+msgstr "Les hôtes s'écrivent sous la forme shop.example."
+
+#: lib/phoenix_kit_auth_smartid.ex:249
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1355
+#, elixir-autogen, elixir-format
+msgid "Hosts that show the button"
+msgstr "Hôtes qui affichent le bouton"
+
+#: lib/phoenix_kit_auth_smartid.ex:245
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1341
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:56
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:254
+#, elixir-autogen, elixir-format
+msgid "Limits and lists"
+msgstr "Limites et listes"
+
+#: lib/phoenix_kit_auth_smartid.ex:250
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1380
+#, elixir-autogen, elixir-format
+msgid "Name the demo shows in the Smart-ID app"
+msgstr "Nom que la démo affiche dans l'application Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:793
+#, elixir-autogen, elixir-format
+msgid "Production"
+msgstr "Production"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1421
+#, elixir-autogen, elixir-format
+msgid "Production relying party UUID"
+msgstr "UUID de partie utilisatrice de production"
+
+#: lib/phoenix_kit_auth_smartid.ex:253
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1392
+#, elixir-autogen, elixir-format
+msgid "Smart-ID production contract"
+msgstr "Contrat de production Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1394
+#, elixir-autogen, elixir-format
+msgid "Production has its own relying party name, apart from the one the demo shows, so preparing it changes nothing for the demo."
+msgstr "La production a son propre nom de partie utilisatrice, distinct de celui qu'affiche la démo : la préparer ne change donc rien à la démo."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1405
+#, elixir-autogen, elixir-format
+msgid "Smart-ID production relying party name"
+msgstr "Nom de partie utilisatrice de production Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1552
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1567
+#, elixir-autogen, elixir-format
+msgid "Remove"
+msgstr "Supprimer"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:882
+#, elixir-autogen, elixir-format
+msgid "SHA-256"
+msgstr "SHA-256"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1333
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1384
+#, elixir-autogen, elixir-format
+msgid "Save"
+msgstr "Enregistrer"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:431
+#, elixir-autogen, elixir-format
+msgid "Saved."
+msgstr "Enregistré."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1511
+#, elixir-autogen, elixir-format
+msgid "Search"
+msgstr "Rechercher"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1359
+#, elixir-autogen, elixir-format
+msgid "Separated by commas. Empty: every host of the site."
+msgstr "Séparés par des virgules. Vide : tous les hôtes du site."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1344
+#, elixir-autogen, elixir-format
+msgid "Sessions today (UTC): %{used} of %{cap}"
+msgstr "Sessions aujourd'hui (UTC) : %{used} sur %{cap}"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1009
+#, elixir-autogen, elixir-format
+msgid "Set"
+msgstr "Définir"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:77
+#, elixir-autogen, elixir-format
+msgid "Settings"
+msgstr "Paramètres"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:726
+#, elixir-autogen, elixir-format
+msgid "Sign in with Smart-ID"
+msgstr "Se connecter avec Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:723
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:117
+#, elixir-autogen, elixir-format
+msgid "Smart-ID"
+msgstr "Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:646
+#, elixir-autogen, elixir-format
+msgid "Smart-ID cannot be changed while you are signed in as someone else."
+msgstr "Smart-ID ne peut pas être modifié lorsque vous êtes connecté en tant que quelqu'un d'autre."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1105
+#, elixir-autogen, elixir-format
+msgid "Smart-ID module"
+msgstr "Module Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:222
+#, elixir-autogen, elixir-format
+msgid "Some settings are not valid. Nothing was saved."
+msgstr "Certains paramètres ne sont pas valides. Rien n'a été enregistré."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1107
+#, elixir-autogen, elixir-format
+msgid "Switched off here, the module is closed on the next page load. Switch it on again from the Modules page."
+msgstr "Désactivé ici, le module est fermé au prochain chargement de page. Réactivez-le depuis la page Modules."
+
+#: lib/phoenix_kit_auth_smartid.ex:235
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1101
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:250
+#, elixir-autogen, elixir-format
+msgid "Switches"
+msgstr "Interrupteurs"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:846
+#, elixir-autogen, elixir-format
+msgid "TLS pins"
+msgstr "Épinglages TLS"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:651
+#, elixir-autogen, elixir-format
+msgid "That is not a valid relying party UUID."
+msgstr "Ce n'est pas un UUID de partie utilisatrice valide."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:655
+#, elixir-autogen, elixir-format
+msgid "The UUID cannot be stored: there is no working encryption key for the site's integrations."
+msgstr "L'UUID ne peut pas être enregistré : il n'y a pas de clé de chiffrement fonctionnelle pour les intégrations du site."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:812
+#, elixir-autogen, elixir-format
+msgid "The bundled certificates cannot be read."
+msgstr "Les certificats fournis ne peuvent pas être lus."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:687
+#, elixir-autogen, elixir-format
+msgid "The change could not be saved."
+msgstr "La modification n'a pas pu être enregistrée."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1414
+#, elixir-autogen, elixir-format
+msgid "The value is stored encrypted and is never shown again. Entering a new one replaces it."
+msgstr "La valeur est enregistrée chiffrée et n'est plus jamais affichée. La saisie d'une nouvelle valeur la remplace."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:739
+#, elixir-autogen, elixir-format
+msgid "This value is not valid."
+msgstr "Cette valeur n'est pas valide."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:308
+#, elixir-autogen, elixir-format
+msgid "Type at least 3 characters."
+msgstr "Saisissez au moins 3 caractères."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:648
+#, elixir-autogen, elixir-format
+msgid "You do not have permission to do that."
+msgstr "Vous n'avez pas l'autorisation de faire cela."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1411
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1448
+#, elixir-autogen, elixir-format
+msgid "not set"
+msgstr "non défini"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1410
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1447
+#, elixir-autogen, elixir-format
+msgid "set"
+msgstr "défini"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1474
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID (a separate service of SK, with its own certificates):"
+msgstr "Mobile-ID (un service distinct de SK, avec ses propres certificats) :"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1431
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID has its own relying party name and UUID, apart from Smart-ID's. The demo uses SK's public ones; production needs both."
+msgstr "Mobile-ID a ses propres nom et UUID de partie utilisatrice, distincts de ceux de Smart-ID. La démo utilise les valeurs publiques de SK ; la production a besoin des deux."
+
+#: lib/phoenix_kit_auth_smartid.ex:254
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1429
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID production contract"
+msgstr "Contrat de production Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1455
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID production relying party UUID"
+msgstr "UUID de partie utilisatrice de production Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1442
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID production relying party name"
+msgstr "Nom de partie utilisatrice de production Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1347
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID sessions today (UTC): %{used} of %{cap}"
+msgstr "Sessions Mobile-ID aujourd'hui (UTC) : %{used} sur %{cap}"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:727
+#, elixir-autogen, elixir-format
+msgid "Sign in with Mobile-ID"
+msgstr "Se connecter avec Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid.ex:255
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1463
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:261
+#, elixir-autogen, elixir-format
+msgid "Certificates and TLS pins"
+msgstr "Certificats et épinglages TLS"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:854
+#, elixir-autogen, elixir-format
+msgid "Trust anchors"
+msgstr "Ancres de confiance"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:862
+#, elixir-autogen, elixir-format
+msgid "Issuing CAs"
+msgstr "AC émettrices"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:896
+#, elixir-autogen, elixir-format
+msgid "due"
+msgstr "à renouveler"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:786
+#, elixir-autogen, elixir-format
+msgid "%{method}: SK's OCSP responder answers a test request and the CRL of the issuing CA's root is valid"
+msgstr "%{method} : le répondeur OCSP de SK répond à une requête de test et la CRL de la racine de l'AC émettrice est valide"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:717
+#, elixir-autogen, elixir-format
+msgid "%{method}: SK's OCSP responder did not answer, or the CRL of the issuing CA's root could not be used"
+msgstr "%{method} : le répondeur OCSP de SK n'a pas répondu, ou la CRL de la racine de l'AC émettrice n'a pas pu être utilisée"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:770
+#, elixir-autogen, elixir-format
+msgid "%{method}: production relying party UUID (stored encrypted)"
+msgstr "%{method} : UUID de partie utilisatrice de production (enregistré chiffré)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:776
+#, elixir-autogen, elixir-format
+msgid "%{method}: production relying party name"
+msgstr "%{method} : nom de partie utilisatrice de production"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:699
+#, elixir-autogen, elixir-format
+msgid "%{method}: the production UUID is not stored"
+msgstr "%{method} : l'UUID de production n'est pas enregistré"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:705
+#, elixir-autogen, elixir-format
+msgid "%{method}: the production name is not stored"
+msgstr "%{method} : le nom de production n'est pas enregistré"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:761
+#, elixir-autogen, elixir-format
+msgid "At least one sign-in method is switched on"
+msgstr "Au moins une méthode de connexion est activée"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1275
+#, elixir-autogen, elixir-format
+msgid "Back to demo"
+msgstr "Revenir à la démo"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1321
+#, elixir-autogen, elixir-format
+msgid "Best effort (let through when SK cannot be reached)"
+msgstr "Au mieux (laisser passer quand SK est injoignable)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1252
+#, elixir-autogen, elixir-format
+msgid "Check SK's OCSP responder"
+msgstr "Tester le répondeur OCSP de SK"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1318
+#, elixir-autogen, elixir-format
+msgid "Enforce (refuse when it cannot be checked)"
+msgstr "Imposer (refuser quand la vérification est impossible)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1324
+#, elixir-autogen, elixir-format
+msgid "Off"
+msgstr "Désactivée"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1282
+#, elixir-autogen, elixir-format
+msgid "Only the Owner can change the environment."
+msgstr "Seul le propriétaire peut changer l'environnement."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:661
+#, elixir-autogen, elixir-format
+msgid "Production is not ready: %{items}."
+msgstr "La production n'est pas prête : %{items}."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1241
+#, elixir-autogen, elixir-format
+msgid "The revocation test (an OCSP request and the CRL of the root) asks about one issuing CA per method (EID-Q 2024E for Smart-ID, EID-Q 2021E for Mobile-ID). The other bundled issuing CAs (EID-Q 2024R, ESTEID-SK 2015, EID-SK 2016) are not tested, so a passed result does not prove that their responders answer; a sign-in with a certificate of one of them is refused if its responder does not."
+msgstr "Le test de révocation (une requête OCSP et la CRL de la racine) interroge une seule AC émettrice par méthode (EID-Q 2024E pour Smart-ID, EID-Q 2021E pour Mobile-ID). Les autres AC émettrices fournies (EID-Q 2024R, ESTEID-SK 2015, EID-SK 2016) ne sont pas testées : un test réussi ne prouve donc pas que leurs répondeurs répondent. Une connexion avec un certificat de l'une d'elles est refusée si son répondeur ne répond pas."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1197
+#, elixir-autogen, elixir-format
+msgid "Unknown"
+msgstr "Inconnu"
+
+#: lib/phoenix_kit_auth_smartid.ex:241
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1225
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:62
+#, elixir-autogen, elixir-format
+msgid "Production readiness"
+msgstr "État de préparation à la production"
+
+#: lib/phoenix_kit_auth_smartid.ex:243
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1289
+#, elixir-autogen, elixir-format
+msgid "Revocation checking"
+msgstr "Vérification de révocation"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1315
+#, elixir-autogen, elixir-format
+msgid "Revocation checking in the demo"
+msgstr "Vérification de révocation en démo"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1264
+#, elixir-autogen, elixir-format
+msgid "Switch to production"
+msgstr "Passer en production"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1261
+#, elixir-autogen, elixir-format
+msgid "Switch to production? Real people will sign in with real identities."
+msgstr "Passer en production ? Des personnes réelles se connecteront avec de vraies identités."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:766
+#, elixir-autogen, elixir-format
+msgid "The identity key is set"
+msgstr "La clé d'identité est définie"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:764
+#, elixir-autogen, elixir-format
+msgid "The site's encryption key works"
+msgstr "La clé de chiffrement du site fonctionne"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1161
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1279
+#, elixir-autogen, elixir-format
+msgid "Waiting for SK's responder (a few seconds)..."
+msgstr "En attente du répondeur de SK (quelques secondes)..."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:690
+#, elixir-autogen, elixir-format
+msgid "no sign-in method is switched on"
+msgstr "aucune méthode de connexion n'est activée"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:758
+#, elixir-autogen, elixir-format
+msgid "not checked"
+msgstr "non vérifié"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:757
+#, elixir-autogen, elixir-format
+msgid "not ready"
+msgstr "pas prêt"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:756
+#, elixir-autogen, elixir-format
+msgid "ready"
+msgstr "prêt"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:695
+#, elixir-autogen, elixir-format
+msgid "the identity key is missing"
+msgstr "la clé d'identité est manquante"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:693
+#, elixir-autogen, elixir-format
+msgid "the site's encryption key does not work"
+msgstr "la clé de chiffrement du site ne fonctionne pas"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:711
+#, elixir-autogen, elixir-format
+msgid "%{method}: a certificate has expired or cannot be used"
+msgstr "%{method} : un certificat a expiré ou ne peut pas être utilisé"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:780
+#, elixir-autogen, elixir-format
+msgid "%{method}: the production certificates are valid"
+msgstr "%{method} : les certificats de production sont valides"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:829
+#, elixir-autogen, elixir-format
+msgid "Every pinned certificate has expired. %{service} calls will fail until the module is updated or the new certificate is added to the site's configuration."
+msgstr "Tous les certificats épinglés ont expiré. Les appels à %{service} échoueront tant que le module n'aura pas été mis à jour ou que le nouveau certificat n'aura pas été ajouté à la configuration du site."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1520
+#, elixir-autogen, elixir-format
+msgid "No account with a connected identity matches."
+msgstr "Aucun compte avec une identité associée ne correspond."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1565
+#, elixir-autogen, elixir-format
+msgid "Remove identity"
+msgstr "Supprimer l'identité"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1465
+#, elixir-autogen, elixir-format
+msgid "The connection to Smart-ID is accepted only with these server certificates. SK announces the next one before it changes them: a release of the module brings it, or the site adds it in its own configuration (extra_tls_pins)."
+msgstr "La connexion à Smart-ID n'est acceptée qu'avec ces certificats de serveur. SK annonce le suivant avant d'en changer : une nouvelle version du module l'apporte, ou le site l'ajoute dans sa propre configuration (extra_tls_pins)."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:820
+#, elixir-autogen, elixir-format
+msgid "The extra TLS pins in the site's configuration (extra_tls_pins) are not usable: each must be a server certificate of the %{service} host. Sign-in with %{service} is refused until they are corrected."
+msgstr "Les épinglages TLS supplémentaires de la configuration du site (extra_tls_pins) ne sont pas utilisables : chacun doit être un certificat de serveur de l'hôte %{service}. La connexion avec %{service} est refusée tant qu'ils ne sont pas corrigés."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:838
+#, elixir-autogen, elixir-format
+msgid "The newest pinned certificate expires in %{days} days. Before then, update the module or add the next certificate to the site's configuration."
+msgstr "Le certificat épinglé le plus récent expire dans %{days} jours. D'ici là, mettez à jour le module ou ajoutez le certificat suivant à la configuration du site."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1090
+#, elixir-autogen, elixir-format
+msgid "The site does not see the visitors' addresses, so all of them share one limit of a few sign-ins in ten minutes. Add :x_headers and :peer_data to the connect_info of the LiveView socket in the site's endpoint, and set the trusted proxies. The module's README has the lines."
+msgstr "Le site ne voit pas les adresses des visiteurs : tous partagent donc une même limite de quelques connexions par tranche de dix minutes. Ajoutez :x_headers et :peer_data au connect_info du socket LiveView dans l'endpoint du site, et définissez les proxys de confiance. Le README du module contient les lignes nécessaires."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:355
+#, elixir-autogen, elixir-format
+msgid "That identity no longer exists."
+msgstr "Cette identité n'existe plus."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:724
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:118
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID"
+msgstr "Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1397
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1434
+#, elixir-autogen, elixir-format
+msgid "While production is selected, only the Owner can change the contract."
+msgstr "Tant que la production est sélectionnée, seul le propriétaire peut modifier le contrat."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1468
+#, elixir-autogen, elixir-format
+msgid "The Owner is told when a certificate below (a pin, a trust anchor or an issuing CA of a switched-on method) expires within %{days} days, and again every seven days; \"due\" marks those."
+msgstr "Le propriétaire est averti lorsqu'un certificat ci-dessous (un épinglage, une ancre de confiance ou une AC émettrice d'une méthode activée) expire dans les %{days} jours, puis de nouveau tous les sept jours ; ceux-ci sont marqués « à renouveler »."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1076
+#, elixir-autogen, elixir-format
+msgid "The settings cannot be read right now. Sign-in with Smart-ID and Mobile-ID is closed until they can be. Reload the page in a moment."
+msgstr "Les paramètres ne peuvent pas être lus pour le moment. La connexion avec Smart-ID et Mobile-ID est fermée jusqu'à ce qu'ils puissent l'être. Rechargez la page dans un instant."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:667
+#, elixir-autogen, elixir-format
+msgid "The settings could not be read, so nothing was changed."
+msgstr "Les paramètres n'ont pas pu être lus : rien n'a donc été modifié."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1125
+#, elixir-autogen, elixir-format
+msgid "Method"
+msgstr "Méthode"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:730
+#, elixir-autogen, elixir-format
+msgid "Register with Mobile-ID"
+msgstr "S'inscrire avec Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:729
+#, elixir-autogen, elixir-format
+msgid "Register with Smart-ID"
+msgstr "S'inscrire avec Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1131
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1181
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:52
+#, elixir-autogen, elixir-format
+msgid "Registration"
+msgstr "Inscription"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:670
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:968
+#, elixir-autogen, elixir-format
+msgid "Registration works only while sign-in by this method is on."
+msgstr "L'inscription ne fonctionne que si la connexion par cette méthode est activée."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1128
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:51
+#, elixir-autogen, elixir-format
+msgid "Sign-in"
+msgstr "Connexion"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:682
+#, elixir-autogen, elixir-format
+msgid "Not everything could be saved."
+msgstr "Tout n'a pas pu être enregistré."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:441
+#, elixir-autogen, elixir-format
+msgid "The page shows what is stored now."
+msgstr "La page affiche ce qui est enregistré maintenant."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:685
+#, elixir-autogen, elixir-format
+msgid "The search did not work. Please try again."
+msgstr "La recherche n'a pas fonctionné. Veuillez réessayer."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1168
+#, elixir-autogen, elixir-format
+msgid "In production only the Owner can switch a method or its registration on."
+msgstr "En production, seul le propriétaire peut activer une méthode ou l'inscription par celle-ci."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1291
+#, elixir-autogen, elixir-format
+msgid "Every sign-in asks SK's OCSP responder whether the person's certificate is revoked. Production always enforces this."
+msgstr "À chaque connexion, le répondeur OCSP de SK est interrogé pour savoir si le certificat de la personne est révoqué. La production l'impose toujours."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:133
+#, elixir-autogen, elixir-format
+msgid "A setting cannot be read right now. Reload the page in a moment."
+msgstr "Un paramètre ne peut pas être lu pour le moment. Rechargez la page dans un instant."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:324
+#, elixir-autogen, elixir-format
+msgid "Download its certificate"
+msgstr "Télécharger son certificat"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1295
+#, elixir-autogen, elixir-format
+msgid "In the demo you can relax it. SK's demo answers \"revoked\" for an account of the demo app until its certificate is uploaded at demo.sk.ee/upload_cert: upload it, and use \"Off\" only when that does not help. It knows the test identities."
+msgstr "Dans la démo, vous pouvez l'assouplir. La démo de SK répond « revoked » (révoqué) pour un compte de l'application de démo tant que son certificat n'est pas téléversé sur demo.sk.ee/upload_cert : téléversez-le, et n'utilisez « Désactivée » que si cela n'aide pas. Elle connaît les identités de test."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:319
+#, elixir-autogen, elixir-format
+msgid "Install the Smart-ID demo app and register an account"
+msgstr "Installer l'application de démo Smart-ID et enregistrer un compte"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:215
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID is for Estonia and Lithuania, and \"Certificate countries\" has neither EE nor LT."
+msgstr "Mobile-ID existe pour l'Estonie et la Lituanie, et « Pays des certificats » ne contient ni EE ni LT."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:306
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID is the quickest: it confirms by itself after a few seconds."
+msgstr "Mobile-ID est le plus rapide : la confirmation se fait toute seule après quelques secondes."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:115
+#, elixir-autogen, elixir-format
+msgid "Not shown"
+msgstr "Non affiché"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:311
+#, elixir-autogen, elixir-format
+msgid "Personal code"
+msgstr "Code personnel"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:308
+#, elixir-autogen, elixir-format
+msgid "Phone number"
+msgstr "Numéro de téléphone"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:163
+#, elixir-autogen, elixir-format
+msgid "Production is selected, but the contract of a method that is switched on cannot be used. The checklist says what is missing."
+msgstr "La production est sélectionnée, mais le contrat d'une méthode activée n'est pas utilisable. La liste de contrôle indique ce qui manque."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:139
+#, elixir-autogen, elixir-format
+msgid "Registration by this method is switched off."
+msgstr "L'inscription par cette méthode est désactivée."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:264
+#, elixir-autogen, elixir-format
+msgid "Settings → Users"
+msgstr "Paramètres → Utilisateurs"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:114
+#, elixir-autogen, elixir-format
+msgid "Shown, but every attempt fails"
+msgstr "Affiché, mais chaque tentative échoue"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:49
+#, elixir-autogen, elixir-format
+msgid "Sign-in and registration"
+msgstr "Connexion et inscription"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:127
+#, elixir-autogen, elixir-format
+msgid "Sign-in by this method is switched off."
+msgstr "La connexion par cette méthode est désactivée."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:80
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1023
+#, elixir-autogen, elixir-format
+msgid "Smart-ID / Mobile-ID"
+msgstr "Smart-ID / Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:315
+#, elixir-autogen, elixir-format
+msgid "Smart-ID needs the demo app on a phone, with an account registered in it, and SK's demo must know the certificate of that account:"
+msgstr "Smart-ID nécessite l'application de démo sur un téléphone, avec un compte enregistré, et la démo de SK doit connaître le certificat de ce compte :"
+
+#: lib/phoenix_kit_auth_smartid.ex:233
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:27
+#, elixir-autogen, elixir-format
+msgid "Status"
+msgstr "État"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:327
+#, elixir-autogen, elixir-format
+msgid "Take the authentication certificate, not the signature one: both files have the same name."
+msgstr "Prenez le certificat d'authentification, pas celui de signature : les deux fichiers portent le même nom."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:245
+#, elixir-autogen, elixir-format
+msgid "The attempt is refused; the log has the reason."
+msgstr "La tentative est refusée ; la raison figure dans le journal."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:201
+#, elixir-autogen, elixir-format
+msgid "The bundled certificates of SK's server cannot be read. Install the module again."
+msgstr "Les certificats fournis du serveur de SK ne peuvent pas être lus. Réinstallez le module."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:242
+#, elixir-autogen, elixir-format
+msgid "The daily cap is 0, which lets nobody in."
+msgstr "Le plafond quotidien est de 0, ce qui ne laisse entrer personne."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1221
+#, elixir-autogen, elixir-format
+msgid "The demo knows test identities only, which are public. Production needs everything below to be ready."
+msgstr "La démo ne connaît que des identités de test, qui sont publiques. La production exige que tout ce qui suit soit prêt."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:187
+#, elixir-autogen, elixir-format
+msgid "The extra TLS pins (extra_tls_pins in the site's configuration) are not usable."
+msgstr "Les épinglages TLS supplémentaires (extra_tls_pins dans la configuration du site) ne sont pas utilisables."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:173
+#, elixir-autogen, elixir-format
+msgid "The identity key is missing or shorter than 32 bytes: set SMART_ID_IDENTITY_KEY and restart the site."
+msgstr "La clé d'identité est manquante ou fait moins de 32 octets : définissez SMART_ID_IDENTITY_KEY et redémarrez le site."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:125
+#, elixir-autogen, elixir-format
+msgid "The module is switched off, here or on the Modules page."
+msgstr "Le module est désactivé, ici ou sur la page des modules."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:222
+#, elixir-autogen, elixir-format
+msgid "The name of this host cannot be shown on the phone: it is too long or not a plain host name."
+msgstr "Le nom de cet hôte ne peut pas être affiché sur le téléphone : il est trop long ou n'est pas un nom d'hôte simple."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:149
+#, elixir-autogen, elixir-format
+msgid "The site has no active Owner, and in the demo nobody can register before it has one (mix phoenix_kit.create_owner)."
+msgstr "Le site n'a pas de propriétaire actif et, dans la démo, personne ne peut s'inscrire avant qu'il en ait un (mix phoenix_kit.create_owner)."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:156
+#, elixir-autogen, elixir-format
+msgid "The site has no active Owner, and nobody can register before it has one (mix phoenix_kit.create_owner)."
+msgstr "Le site n'a pas de propriétaire actif, et personne ne peut s'inscrire avant qu'il en ait un (mix phoenix_kit.create_owner)."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:136
+#, elixir-autogen, elixir-format
+msgid "The site is closed for registration (\"Anyone can register\" is off)."
+msgstr "Le site est fermé aux inscriptions (« Tout le monde peut s'inscrire » est désactivé)."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:229
+#, elixir-autogen, elixir-format
+msgid "The site is not known to be served on this host. List every host of the site, this one too, in \"Hosts that show the button\"."
+msgstr "Rien n'indique que le site est servi sur cet hôte. Indiquez tous les hôtes du site, celui-ci compris, dans « Hôtes qui affichent le bouton »."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:142
+#, elixir-autogen, elixir-format
+msgid "The site registers organizations only, and this method makes accounts for persons."
+msgstr "Le site n'inscrit que des organisations, et cette méthode crée des comptes de personnes."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:180
+#, elixir-autogen, elixir-format
+msgid "The site's encryption key for integrations does not work. It is set in the site's configuration."
+msgstr "La clé de chiffrement du site pour les intégrations ne fonctionne pas. Elle se définit dans la configuration du site."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1218
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:170
+#, elixir-autogen, elixir-format
+msgid "The stored environment is not a known value. Select one again."
+msgstr "L'environnement enregistré n'est pas une valeur connue. Sélectionnez-en un à nouveau."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:130
+#, elixir-autogen, elixir-format
+msgid "This host is not in the list \"Hosts that show the button\"."
+msgstr "Cet hôte n'est pas dans la liste « Hôtes qui affichent le bouton »."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:236
+#, elixir-autogen, elixir-format
+msgid "Today's sessions are used up. New ones are counted from midnight UTC, or raise the daily cap."
+msgstr "Les sessions du jour sont épuisées. Le compte repart à minuit UTC, ou augmentez le plafond quotidien."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:290
+#, elixir-autogen, elixir-format
+msgid "Try it"
+msgstr "Essayer"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:332
+#, elixir-autogen, elixir-format
+msgid "Upload the certificate and see \"Good\""
+msgstr "Téléverser le certificat et voir « Good »"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1182
+#, elixir-autogen, elixir-format
+msgid "With registration on, the button is on the registration page too, and a person whose identity is connected to no account can create one."
+msgstr "Quand l'inscription est activée, le bouton figure aussi sur la page d'inscription, et une personne dont l'identité n'est associée à aucun compte peut en créer un."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:113
+#, elixir-autogen, elixir-format
+msgid "Works"
+msgstr "Fonctionne"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:45
+#, elixir-autogen, elixir-format
+msgid "this page"
+msgstr "cette page"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:296
+#, elixir-autogen, elixir-format
+msgid "Open the log-in page in a private window: a signed-in visitor does not see the buttons."
+msgstr "Ouvrez la page de connexion dans une fenêtre privée : un visiteur connecté ne voit pas les boutons."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:340
+#, elixir-autogen, elixir-format
+msgid "Until then every attempt is refused: SK's demo does not know this certificate. An account that is registered anew needs its own upload."
+msgstr "D'ici là, chaque tentative est refusée : la démo de SK ne connaît pas ce certificat. Un compte enregistré à nouveau demande son propre téléversement."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:194
+#, elixir-autogen, elixir-format
+msgid "No pinned certificate of SK's server is valid today. Update the module, or add the new certificate to the site's configuration."
+msgstr "Aucun certificat épinglé du serveur de SK n'est valide aujourd'hui. Mettez le module à jour ou ajoutez le nouveau certificat à la configuration du site."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:98
+#, elixir-autogen, elixir-format
+msgid "Accounts of: %{countries}."
+msgstr "Comptes de : %{countries}."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:349
+#, elixir-autogen, elixir-format
+msgid "An identity that is new here is asked for an e-mail address. The link in the mail makes the account: it works for %{minutes} minutes, and only in the same browser."
+msgstr "Pour une identité nouvelle ici, une adresse e-mail est demandée. Le lien contenu dans l'e-mail crée le compte : il fonctionne pendant %{minutes} minutes, et seulement dans le même navigateur."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:292
+#, elixir-autogen, elixir-format
+msgid "Nobody can sign in yet: first correct what the status above says."
+msgstr "Personne ne peut encore se connecter : corrigez d'abord ce qu'indique l'état ci-dessus."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:351
+#, elixir-autogen, elixir-format
+msgid "Registration is not possible, so an identity that is new here ends at \"not connected\". Choose \"I already have an account\" there, sign in, and connect it in your profile."
+msgstr "L'inscription n'est pas possible : une identité nouvelle ici aboutit donc à « non associé ». Choisissez-y « J'ai déjà un compte », connectez-vous et associez-la dans votre profil."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:101
+#, elixir-autogen, elixir-format
+msgid "The accepted countries cannot be read right now."
+msgstr "Les pays acceptés ne peuvent pas être lus pour le moment."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:208
+#, elixir-autogen, elixir-format
+msgid "The bundled certificates of SK that a person's certificate is checked against cannot be read. Install the module again."
+msgstr "Les certificats fournis de SK, qui servent à vérifier celui d'une personne, ne peuvent pas être lus. Réinstallez le module."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:303
+#, elixir-autogen, elixir-format
+msgid "Use an ordinary account or make a new one: an account that can open the admin area cannot use test identities."
+msgstr "Utilisez un compte ordinaire ou créez-en un : un compte qui a accès à l'espace d'administration ne peut pas utiliser d'identités de test."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:61
+#, elixir-autogen, elixir-format
+msgid "This is what the site can tell by itself: SK is not asked. The Owner can check SK's revocation service for production there:"
+msgstr "Voilà ce que le site peut constater lui-même : SK n'est pas interrogé. Le propriétaire peut vérifier le service de révocation de SK pour la production ici :"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:337
+#, elixir-autogen, elixir-format
+msgid "That phone alone is enough: open this site on it and press \"Open Smart-ID app\" under the code."
+msgstr "Ce téléphone suffit : ouvrez-y ce site et appuyez sur « Ouvrir l'application Smart-ID » sous le code."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:345
+#, elixir-autogen, elixir-format
+msgid "Identity removed. The person is told if their notifications are on or mail reaches them."
+msgstr "Identité supprimée. La personne est avertie si ses notifications sont activées ou si un e-mail lui parvient."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1043
+#, elixir-autogen, elixir-format
+msgid "Close"
+msgstr "Fermer"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1065
+#, elixir-autogen, elixir-format
+msgid "The database tables of this module are missing or out of date, so sign-in with Smart-ID and Mobile-ID does not work. Run mix phoenix_kit.update, then reload this page."
+msgstr "Les tables de base de données de ce module sont absentes ou obsolètes : la connexion avec Smart-ID et Mobile-ID ne fonctionne donc pas. Exécutez mix phoenix_kit.update, puis rechargez cette page."
+
+#: lib/phoenix_kit_auth_smartid.ex:256
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1487
+#, elixir-autogen, elixir-format
+msgid "Connected identities"
+msgstr "Identités associées"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:680
+#, elixir-autogen, elixir-format
+msgid "Revocation checking can be changed only in the demo."
+msgstr "La vérification de révocation ne peut être modifiée qu'en démo."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1174
+#, elixir-autogen, elixir-format
+msgid "Shows the Smart-ID button on the log-in page and the Smart-ID tab in profiles."
+msgstr "Affiche le bouton Smart-ID sur la page de connexion et l'onglet Smart-ID dans les profils."
+
+#: lib/phoenix_kit_auth_smartid.ex:227
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1024
+#, elixir-autogen, elixir-format
+msgid "Sign in with Smart-ID: switches, limits and the identities connected to accounts."
+msgstr "Connexion avec Smart-ID : interrupteurs, limites et identités associées aux comptes."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1211
+#, elixir-autogen, elixir-format
+msgid "The contract of a method that is switched on cannot be used. The checklist says what is missing; or go back to demo. While identities connected in production exist, remove them first under \"Connected identities\" below (search by e-mail address)."
+msgstr "Le contrat d'une méthode activée n'est pas utilisable. La liste de contrôle indique ce qui manque ; sinon, revenez à la démo. Tant qu'il existe des identités associées en production, supprimez-les d'abord sous « Identités associées » ci-dessous (recherche par adresse e-mail)."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:674
+#, elixir-autogen, elixir-format
+msgid "The environment cannot be changed while identities connected in the other environment exist. Remove them first under \"Connected identities\" below (search by e-mail address)."
+msgstr "L'environnement ne peut pas être changé tant qu'il existe des identités associées dans l'autre environnement. Supprimez-les d'abord sous « Identités associées » ci-dessous (recherche par adresse e-mail)."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1302
+#, elixir-autogen, elixir-format
+msgid "This setting is for the demo. It cannot be changed while the site is in production."
+msgstr "Ce réglage concerne la démo. Il ne peut pas être modifié tant que le site est en production."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1489
+#, elixir-autogen, elixir-format
+msgid "Find an account by its e-mail address to see the identities connected to it and remove one. The person is then sent a notice on this site and an e-mail, where the site and their account allow them."
+msgstr "Recherchez un compte par son adresse e-mail pour voir les identités qui y sont associées et en supprimer une. La personne reçoit alors une notification sur ce site et un e-mail, lorsque le site et son compte le permettent."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1178
+#, elixir-autogen, elixir-format
+msgid "Shows the Mobile-ID button on the log-in page and the Mobile-ID option in profiles. Mobile-ID is a separate contract with SK; the demo needs none. Turning it on also lets every account connected with Smart-ID sign in by Mobile-ID, with the same personal code: a request goes to the phone number that is typed. About the first such sign-in the account holder is sent a notice on this site and an e-mail, where the site and their account allow them."
+msgstr "Affiche le bouton Mobile-ID sur la page de connexion et l'option Mobile-ID dans les profils. Mobile-ID fait l'objet d'un contrat distinct avec SK ; la démo n'en nécessite aucun. L'activer permet aussi à tout compte associé à Smart-ID de se connecter par Mobile-ID, avec le même code personnel : une demande est envoyée au numéro de téléphone saisi. Lors de la première connexion de ce type, le titulaire du compte reçoit une notification sur ce site et un e-mail, lorsque le site et son compte le permettent."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1568
+#, elixir-autogen, elixir-format
+msgid "The person will not be able to sign in with this identity any more, by Smart-ID or Mobile-ID. A notice on this site and an e-mail about the removal are sent to them, where the site and their account allow them."
+msgstr "La personne ne pourra plus se connecter avec cette identité, ni par Smart-ID ni par Mobile-ID. Une notification sur ce site et un e-mail l'informent de la suppression, lorsque le site et son compte le permettent."

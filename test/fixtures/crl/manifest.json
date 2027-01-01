@@ -1,0 +1,70 @@
+{
+ "_comment": "Real CRLs of SK's roots (free of charge, the addresses in the CRL Distribution Points of the issuing CAs), downloaded 2026-12-20T15:26Z. Public data only: lists of revoked CA certificates and, for the demo, test certificates.",
+ "cases": [
+  {
+   "environment": "prod",
+   "file": "SK_ROOT_G1E.crl",
+   "issuers": [
+    "prod/eid_q_2024e.pem",
+    "mobile_id/prod/eid_q_2021e.pem"
+   ],
+   "root": "prod/root_g1e.pem",
+   "sha256": "1675bf2e499e9ff707e658b707ae9c67a34ea73a06def02ffdb5c3cf0729755c",
+   "url": "http://c.sk.ee/SK_ROOT_G1E.crl"
+  },
+  {
+   "environment": "prod",
+   "file": "SK_ROOT_G1R.crl",
+   "issuers": [
+    "prod/eid_q_2024r.pem"
+   ],
+   "root": "prod/root_g1r.pem",
+   "sha256": "9f835e90762bfa73c85e8b71b2f579ce61611cf65f3c885eb9683aa4bff36bb1",
+   "url": "http://c.sk.ee/SK_ROOT_G1R.crl"
+  },
+  {
+   "environment": "prod",
+   "file": "eeccrca.crl",
+   "issuers": [
+    "mobile_id/prod/eid_sk_2016.pem",
+    "mobile_id/prod/esteid_sk_2015.pem"
+   ],
+   "root": "mobile_id/prod/ee_root.pem",
+   "sha256": "d710df66bd316eb64feced529ccafd56952ade8c209a51fd59119dc9f2c2b644",
+   "url": "http://www.sk.ee/repository/crls/eeccrca.crl"
+  },
+  {
+   "environment": "demo",
+   "file": "TEST_SK_ROOT_G1_2021E.crl",
+   "issuers": [
+    "demo/test_eid_q_2024e.pem",
+    "mobile_id/demo/test_eid_q_2021e.pem"
+   ],
+   "root": "demo/test_root_g1e.pem",
+   "sha256": "8e1f3d1d702d6141062b4229cecccd17de507c82f6c2773bba8de3c18c44943c",
+   "url": "http://c.sk.ee/TEST_SK_ROOT_G1_2021E.crl"
+  },
+  {
+   "environment": "demo",
+   "file": "TEST_SK_ROOT_G1_2021R.crl",
+   "issuers": [
+    "demo/test_eid_q_2024r.pem"
+   ],
+   "root": "demo/test_root_g1r.pem",
+   "sha256": "e851edf3533a24749d6ced5f892d7276d89806a0639365dc36e90da94a6e60d8",
+   "url": "http://c.sk.ee/TEST_SK_ROOT_G1_2021R.crl"
+  },
+  {
+   "environment": "demo",
+   "file": "test_eeccrca.crl",
+   "issuers": [
+    "mobile_id/demo/test_eid_sk_2016.pem",
+    "mobile_id/demo/test_esteid_sk_2015.pem"
+   ],
+   "root": "mobile_id/demo/test_ee_root.pem",
+   "sha256": "107be51f301faa2e144129d5f6db225eb508a0e31f9f2d6f6fb7e268575521bd",
+   "url": "https://www.sk.ee/repository/crls/test_eeccrca.crl"
+  }
+ ],
+ "received_at": "2026-12-20T15:26:00Z"
+}

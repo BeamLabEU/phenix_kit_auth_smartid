@@ -1,0 +1,938 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: lv\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
+
+#: lib/phoenix_kit_auth_smartid.ex:248
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1365
+#, elixir-autogen, elixir-format
+msgid "Certificate countries"
+msgstr "Sertifikātu valstis"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1541
+#, elixir-autogen, elixir-format
+msgid "Connected %{date}"
+msgstr "Savienots %{date}"
+
+#: lib/phoenix_kit_auth_smartid.ex:247
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1373
+#, elixir-autogen, elixir-format
+msgid "Daily cap of sessions (for each method)"
+msgstr "Sesiju dienas limits (katram pieteikšanās veidam)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1507
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1508
+#, elixir-autogen, elixir-format
+msgid "E-mail address"
+msgstr "E-pasta adrese"
+
+#: lib/phoenix_kit_auth_smartid.ex:239
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1190
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:257
+#, elixir-autogen, elixir-format
+msgid "Environment"
+msgstr "Vide"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:883
+#, elixir-autogen, elixir-format
+msgid "Expires"
+msgstr "Derīgs līdz"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:738
+#, elixir-autogen, elixir-format
+msgid "Give a name of 1 to 100 characters."
+msgstr "Norādiet nosaukumu no 1 līdz 100 rakstzīmēm."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:737
+#, elixir-autogen, elixir-format
+msgid "Give a whole number from 0 to 1000000."
+msgstr "Norādiet veselu skaitli no 0 līdz 1000000."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:735
+#, elixir-autogen, elixir-format
+msgid "Give two-letter country codes, like EE, LV, LT."
+msgstr "Norādiet divu burtu valstu kodus, piemēram, EE, LV, LT."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:732
+#, elixir-autogen, elixir-format
+msgid "Hosts are written like shop.example."
+msgstr "Resursdatorus raksta šādi: shop.example."
+
+#: lib/phoenix_kit_auth_smartid.ex:249
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1355
+#, elixir-autogen, elixir-format
+msgid "Hosts that show the button"
+msgstr "Resursdatori, kuros rāda pogu"
+
+#: lib/phoenix_kit_auth_smartid.ex:245
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1341
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:56
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:254
+#, elixir-autogen, elixir-format
+msgid "Limits and lists"
+msgstr "Limiti un saraksti"
+
+#: lib/phoenix_kit_auth_smartid.ex:250
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1380
+#, elixir-autogen, elixir-format
+msgid "Name the demo shows in the Smart-ID app"
+msgstr "Nosaukums, ko demonstrācijas vide rāda Smart-ID lietotnē"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:793
+#, elixir-autogen, elixir-format
+msgid "Production"
+msgstr "Produkcijas vide"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1421
+#, elixir-autogen, elixir-format
+msgid "Production relying party UUID"
+msgstr "Produkcijas atkarīgās puses UUID"
+
+#: lib/phoenix_kit_auth_smartid.ex:253
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1392
+#, elixir-autogen, elixir-format
+msgid "Smart-ID production contract"
+msgstr "Smart-ID produkcijas līgums"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1394
+#, elixir-autogen, elixir-format
+msgid "Production has its own relying party name, apart from the one the demo shows, so preparing it changes nothing for the demo."
+msgstr "Produkcijas videi ir savs atkarīgās puses nosaukums, atsevišķs no tā, ko rāda demonstrācijas vide, tāpēc tās sagatavošana demonstrācijas vidē neko nemaina."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1405
+#, elixir-autogen, elixir-format
+msgid "Smart-ID production relying party name"
+msgstr "Smart-ID produkcijas atkarīgās puses nosaukums"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1552
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1567
+#, elixir-autogen, elixir-format
+msgid "Remove"
+msgstr "Noņemt"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:882
+#, elixir-autogen, elixir-format
+msgid "SHA-256"
+msgstr "SHA-256"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1333
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1384
+#, elixir-autogen, elixir-format
+msgid "Save"
+msgstr "Saglabāt"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:431
+#, elixir-autogen, elixir-format
+msgid "Saved."
+msgstr "Saglabāts."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1511
+#, elixir-autogen, elixir-format
+msgid "Search"
+msgstr "Meklēt"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1359
+#, elixir-autogen, elixir-format
+msgid "Separated by commas. Empty: every host of the site."
+msgstr "Atdaliet ar komatiem. Tukšs: visi vietnes resursdatori."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1344
+#, elixir-autogen, elixir-format
+msgid "Sessions today (UTC): %{used} of %{cap}"
+msgstr "Sesijas šodien (UTC): %{used} no %{cap}"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1009
+#, elixir-autogen, elixir-format
+msgid "Set"
+msgstr "Iestatīt"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:77
+#, elixir-autogen, elixir-format
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:726
+#, elixir-autogen, elixir-format
+msgid "Sign in with Smart-ID"
+msgstr "Pieteikties ar Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:723
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:117
+#, elixir-autogen, elixir-format
+msgid "Smart-ID"
+msgstr "Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:646
+#, elixir-autogen, elixir-format
+msgid "Smart-ID cannot be changed while you are signed in as someone else."
+msgstr "Smart-ID nevar mainīt, kamēr esat pieteicies kā kāds cits."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1105
+#, elixir-autogen, elixir-format
+msgid "Smart-ID module"
+msgstr "Smart-ID modulis"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:222
+#, elixir-autogen, elixir-format
+msgid "Some settings are not valid. Nothing was saved."
+msgstr "Daži iestatījumi nav derīgi. Nekas netika saglabāts."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1107
+#, elixir-autogen, elixir-format
+msgid "Switched off here, the module is closed on the next page load. Switch it on again from the Modules page."
+msgstr "Ja modulis šeit tiek izslēgts, tas tiek aizvērts, nākamreiz ielādējot lapu. Ieslēdziet to atkal lapā „Modules”."
+
+#: lib/phoenix_kit_auth_smartid.ex:235
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1101
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:250
+#, elixir-autogen, elixir-format
+msgid "Switches"
+msgstr "Slēdži"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:846
+#, elixir-autogen, elixir-format
+msgid "TLS pins"
+msgstr "TLS piesaistes"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:651
+#, elixir-autogen, elixir-format
+msgid "That is not a valid relying party UUID."
+msgstr "Tas nav derīgs atkarīgās puses UUID."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:655
+#, elixir-autogen, elixir-format
+msgid "The UUID cannot be stored: there is no working encryption key for the site's integrations."
+msgstr "UUID nevar saglabāt: vietnes integrāciju šifrēšanas atslēgas nav vai tā nedarbojas."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:812
+#, elixir-autogen, elixir-format
+msgid "The bundled certificates cannot be read."
+msgstr "Komplektā iekļautos sertifikātus nevar nolasīt."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:687
+#, elixir-autogen, elixir-format
+msgid "The change could not be saved."
+msgstr "Izmaiņas neizdevās saglabāt."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1414
+#, elixir-autogen, elixir-format
+msgid "The value is stored encrypted and is never shown again. Entering a new one replaces it."
+msgstr "Vērtība tiek glabāta šifrēta un vairs netiek rādīta. Ievadot jaunu, tā tiek aizstāta."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:739
+#, elixir-autogen, elixir-format
+msgid "This value is not valid."
+msgstr "Šī vērtība nav derīga."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:308
+#, elixir-autogen, elixir-format
+msgid "Type at least 3 characters."
+msgstr "Ierakstiet vismaz 3 rakstzīmes."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:648
+#, elixir-autogen, elixir-format
+msgid "You do not have permission to do that."
+msgstr "Jums nav atļaujas to darīt."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1411
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1448
+#, elixir-autogen, elixir-format
+msgid "not set"
+msgstr "nav iestatīts"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1410
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1447
+#, elixir-autogen, elixir-format
+msgid "set"
+msgstr "iestatīts"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1474
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID (a separate service of SK, with its own certificates):"
+msgstr "Mobile-ID (atsevišķs SK pakalpojums ar saviem sertifikātiem):"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1431
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID has its own relying party name and UUID, apart from Smart-ID's. The demo uses SK's public ones; production needs both."
+msgstr "Mobile-ID ir savs atkarīgās puses nosaukums un UUID, atsevišķi no Smart-ID. Demonstrācijas vide izmanto SK publiskos datus; produkcijas videi vajag abus."
+
+#: lib/phoenix_kit_auth_smartid.ex:254
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1429
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID production contract"
+msgstr "Mobile-ID produkcijas līgums"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1455
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID production relying party UUID"
+msgstr "Mobile-ID produkcijas atkarīgās puses UUID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1442
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID production relying party name"
+msgstr "Mobile-ID produkcijas atkarīgās puses nosaukums"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1347
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID sessions today (UTC): %{used} of %{cap}"
+msgstr "Mobile-ID sesijas šodien (UTC): %{used} no %{cap}"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:727
+#, elixir-autogen, elixir-format
+msgid "Sign in with Mobile-ID"
+msgstr "Pieteikties ar Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid.ex:255
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1463
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:261
+#, elixir-autogen, elixir-format
+msgid "Certificates and TLS pins"
+msgstr "Sertifikāti un TLS piesaistes"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:854
+#, elixir-autogen, elixir-format
+msgid "Trust anchors"
+msgstr "Uzticamības enkuri"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:862
+#, elixir-autogen, elixir-format
+msgid "Issuing CAs"
+msgstr "Izdevējas sertifikācijas iestādes"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:896
+#, elixir-autogen, elixir-format
+msgid "due"
+msgstr "jāatjauno"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:786
+#, elixir-autogen, elixir-format
+msgid "%{method}: SK's OCSP responder answers a test request and the CRL of the issuing CA's root is valid"
+msgstr "%{method}: SK OCSP atbildētājs atbild uz pārbaudes pieprasījumu, un izdevējas sertifikācijas iestādes saknes CRL ir derīgs"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:717
+#, elixir-autogen, elixir-format
+msgid "%{method}: SK's OCSP responder did not answer, or the CRL of the issuing CA's root could not be used"
+msgstr "%{method}: SK OCSP atbildētājs neatbildēja vai izdevējas sertifikācijas iestādes saknes CRL nevarēja izmantot"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:770
+#, elixir-autogen, elixir-format
+msgid "%{method}: production relying party UUID (stored encrypted)"
+msgstr "%{method}: produkcijas atkarīgās puses UUID (glabāts šifrēts)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:776
+#, elixir-autogen, elixir-format
+msgid "%{method}: production relying party name"
+msgstr "%{method}: produkcijas atkarīgās puses nosaukums"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:699
+#, elixir-autogen, elixir-format
+msgid "%{method}: the production UUID is not stored"
+msgstr "%{method}: produkcijas UUID nav saglabāts"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:705
+#, elixir-autogen, elixir-format
+msgid "%{method}: the production name is not stored"
+msgstr "%{method}: produkcijas nosaukums nav saglabāts"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:761
+#, elixir-autogen, elixir-format
+msgid "At least one sign-in method is switched on"
+msgstr "Ir ieslēgts vismaz viens pieteikšanās veids"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1275
+#, elixir-autogen, elixir-format
+msgid "Back to demo"
+msgstr "Atpakaļ uz demonstrācijas vidi"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1321
+#, elixir-autogen, elixir-format
+msgid "Best effort (let through when SK cannot be reached)"
+msgstr "Pēc iespējas (ielaist, ja SK nav sasniedzams)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1252
+#, elixir-autogen, elixir-format
+msgid "Check SK's OCSP responder"
+msgstr "Pārbaudīt SK OCSP atbildētāju"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1318
+#, elixir-autogen, elixir-format
+msgid "Enforce (refuse when it cannot be checked)"
+msgstr "Obligāti (atteikt, ja nevar pārbaudīt)"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1324
+#, elixir-autogen, elixir-format
+msgid "Off"
+msgstr "Izslēgts"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1282
+#, elixir-autogen, elixir-format
+msgid "Only the Owner can change the environment."
+msgstr "Vidi var mainīt tikai Īpašnieks."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:661
+#, elixir-autogen, elixir-format
+msgid "Production is not ready: %{items}."
+msgstr "Produkcijas vide nav gatava: %{items}."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1241
+#, elixir-autogen, elixir-format
+msgid "The revocation test (an OCSP request and the CRL of the root) asks about one issuing CA per method (EID-Q 2024E for Smart-ID, EID-Q 2021E for Mobile-ID). The other bundled issuing CAs (EID-Q 2024R, ESTEID-SK 2015, EID-SK 2016) are not tested, so a passed result does not prove that their responders answer; a sign-in with a certificate of one of them is refused if its responder does not."
+msgstr "Atsaukšanas tests (OCSP pieprasījums un saknes CRL) pārbauda vienu izdevēju sertifikācijas iestādi katram pieteikšanās veidam (EID-Q 2024E Smart-ID, EID-Q 2021E Mobile-ID). Pārējās komplektā iekļautās izdevējas sertifikācijas iestādes (EID-Q 2024R, ESTEID-SK 2015, EID-SK 2016) netiek testētas, tāpēc sekmīgs rezultāts nepierāda, ka to atbildētāji atbild; pieteikšanās ar kādas šīs iestādes sertifikātu tiek atteikta, ja tās atbildētājs neatbild."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1197
+#, elixir-autogen, elixir-format
+msgid "Unknown"
+msgstr "Nezināms"
+
+#: lib/phoenix_kit_auth_smartid.ex:241
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1225
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:62
+#, elixir-autogen, elixir-format
+msgid "Production readiness"
+msgstr "Produkcijas vides gatavība"
+
+#: lib/phoenix_kit_auth_smartid.ex:243
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1289
+#, elixir-autogen, elixir-format
+msgid "Revocation checking"
+msgstr "Atsaukšanas pārbaude"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1315
+#, elixir-autogen, elixir-format
+msgid "Revocation checking in the demo"
+msgstr "Atsaukšanas pārbaude demonstrācijas vidē"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1264
+#, elixir-autogen, elixir-format
+msgid "Switch to production"
+msgstr "Pārslēgt uz produkcijas vidi"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1261
+#, elixir-autogen, elixir-format
+msgid "Switch to production? Real people will sign in with real identities."
+msgstr "Pārslēgt uz produkcijas vidi? Īsti cilvēki pieteiksies ar īstām identitātēm."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:766
+#, elixir-autogen, elixir-format
+msgid "The identity key is set"
+msgstr "Identitātes atslēga ir iestatīta"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:764
+#, elixir-autogen, elixir-format
+msgid "The site's encryption key works"
+msgstr "Vietnes šifrēšanas atslēga darbojas"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1161
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1279
+#, elixir-autogen, elixir-format
+msgid "Waiting for SK's responder (a few seconds)..."
+msgstr "Gaida SK atbildētāju (dažas sekundes)..."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:690
+#, elixir-autogen, elixir-format
+msgid "no sign-in method is switched on"
+msgstr "nav ieslēgts neviens pieteikšanās veids"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:758
+#, elixir-autogen, elixir-format
+msgid "not checked"
+msgstr "nav pārbaudīts"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:757
+#, elixir-autogen, elixir-format
+msgid "not ready"
+msgstr "nav gatavs"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:756
+#, elixir-autogen, elixir-format
+msgid "ready"
+msgstr "gatavs"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:695
+#, elixir-autogen, elixir-format
+msgid "the identity key is missing"
+msgstr "trūkst identitātes atslēgas"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:693
+#, elixir-autogen, elixir-format
+msgid "the site's encryption key does not work"
+msgstr "vietnes šifrēšanas atslēga nedarbojas"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:711
+#, elixir-autogen, elixir-format
+msgid "%{method}: a certificate has expired or cannot be used"
+msgstr "%{method}: kāda sertifikāta derīguma termiņš ir beidzies vai to nevar izmantot"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:780
+#, elixir-autogen, elixir-format
+msgid "%{method}: the production certificates are valid"
+msgstr "%{method}: produkcijas sertifikāti ir derīgi"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:829
+#, elixir-autogen, elixir-format
+msgid "Every pinned certificate has expired. %{service} calls will fail until the module is updated or the new certificate is added to the site's configuration."
+msgstr "Visu piesaistīto sertifikātu derīguma termiņš ir beidzies. Pieprasījumi pakalpojumam %{service} neizdosies, līdz modulis tiks atjaunināts vai jaunais sertifikāts tiks pievienots vietnes konfigurācijai."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1520
+#, elixir-autogen, elixir-format
+msgid "No account with a connected identity matches."
+msgstr "Neatbilst neviens konts ar savienotu identitāti."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1565
+#, elixir-autogen, elixir-format
+msgid "Remove identity"
+msgstr "Noņemt identitāti"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1465
+#, elixir-autogen, elixir-format
+msgid "The connection to Smart-ID is accepted only with these server certificates. SK announces the next one before it changes them: a release of the module brings it, or the site adds it in its own configuration (extra_tls_pins)."
+msgstr "Savienojums ar Smart-ID tiek pieņemts tikai ar šiem servera sertifikātiem. SK izsludina nākamo, pirms tos nomaina: tas tiek iekļauts jaunā moduļa versijā vai arī vietne to pievieno savā konfigurācijā (extra_tls_pins)."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:820
+#, elixir-autogen, elixir-format
+msgid "The extra TLS pins in the site's configuration (extra_tls_pins) are not usable: each must be a server certificate of the %{service} host. Sign-in with %{service} is refused until they are corrected."
+msgstr "Papildu TLS piesaistes vietnes konfigurācijā (extra_tls_pins) nav izmantojamas: katrai jābūt %{service} resursdatora servera sertifikātam. Pieteikšanās ar %{service} tiek atteikta, līdz tās tiek izlabotas."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:838
+#, elixir-autogen, elixir-format
+msgid "The newest pinned certificate expires in %{days} days. Before then, update the module or add the next certificate to the site's configuration."
+msgstr "Jaunākā piesaistītā sertifikāta derīguma termiņš beigsies pēc %{days} dienām. Pirms tam atjauniniet moduli vai pievienojiet nākamo sertifikātu vietnes konfigurācijai."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1090
+#, elixir-autogen, elixir-format
+msgid "The site does not see the visitors' addresses, so all of them share one limit of a few sign-ins in ten minutes. Add :x_headers and :peer_data to the connect_info of the LiveView socket in the site's endpoint, and set the trusted proxies. The module's README has the lines."
+msgstr "Vietne neredz apmeklētāju adreses, tāpēc viņiem visiem ir viens kopīgs limits – dažas pieteikšanās desmit minūtēs. Pievienojiet :x_headers un :peer_data LiveView ligzdas connect_info vietnes galapunktā (endpoint) un iestatiet uzticamos starpniekserverus. Nepieciešamās rindas ir moduļa README failā."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:355
+#, elixir-autogen, elixir-format
+msgid "That identity no longer exists."
+msgstr "Šī identitāte vairs nepastāv."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:724
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:118
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID"
+msgstr "Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1397
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1434
+#, elixir-autogen, elixir-format
+msgid "While production is selected, only the Owner can change the contract."
+msgstr "Kamēr ir izvēlēta produkcijas vide, līgumu var mainīt tikai Īpašnieks."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1468
+#, elixir-autogen, elixir-format
+msgid "The Owner is told when a certificate below (a pin, a trust anchor or an issuing CA of a switched-on method) expires within %{days} days, and again every seven days; \"due\" marks those."
+msgstr "Īpašnieks saņem paziņojumu, ja kāda tālāk norādītā sertifikāta (ieslēgta pieteikšanās veida piesaistes, uzticamības enkura vai izdevējas sertifikācijas iestādes sertifikāta) derīguma termiņš beidzas %{days} dienu laikā, un pēc tam atkārtoti ik pēc septiņām dienām; tādus apzīmē „jāatjauno”."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1076
+#, elixir-autogen, elixir-format
+msgid "The settings cannot be read right now. Sign-in with Smart-ID and Mobile-ID is closed until they can be. Reload the page in a moment."
+msgstr "Iestatījumus pašlaik nevar nolasīt. Pieteikšanās ar Smart-ID un Mobile-ID ir slēgta, līdz tos atkal varēs nolasīt. Pēc brīža pārlādējiet lapu."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:667
+#, elixir-autogen, elixir-format
+msgid "The settings could not be read, so nothing was changed."
+msgstr "Iestatījumus neizdevās nolasīt, tāpēc nekas netika mainīts."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1125
+#, elixir-autogen, elixir-format
+msgid "Method"
+msgstr "Veids"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:730
+#, elixir-autogen, elixir-format
+msgid "Register with Mobile-ID"
+msgstr "Reģistrēties ar Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:729
+#, elixir-autogen, elixir-format
+msgid "Register with Smart-ID"
+msgstr "Reģistrēties ar Smart-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1131
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1181
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:52
+#, elixir-autogen, elixir-format
+msgid "Registration"
+msgstr "Reģistrācija"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:670
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:968
+#, elixir-autogen, elixir-format
+msgid "Registration works only while sign-in by this method is on."
+msgstr "Reģistrācija darbojas tikai tad, kad ir ieslēgta pieteikšanās šādā veidā."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1128
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:51
+#, elixir-autogen, elixir-format
+msgid "Sign-in"
+msgstr "Pieteikšanās"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:682
+#, elixir-autogen, elixir-format
+msgid "Not everything could be saved."
+msgstr "Ne visu izdevās saglabāt."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:441
+#, elixir-autogen, elixir-format
+msgid "The page shows what is stored now."
+msgstr "Lapā redzams tas, kas ir saglabāts tagad."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:685
+#, elixir-autogen, elixir-format
+msgid "The search did not work. Please try again."
+msgstr "Meklēšana neizdevās. Lūdzu, mēģiniet vēlreiz."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1168
+#, elixir-autogen, elixir-format
+msgid "In production only the Owner can switch a method or its registration on."
+msgstr "Produkcijas vidē veidu vai reģistrāciju ar to var ieslēgt tikai Īpašnieks."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1291
+#, elixir-autogen, elixir-format
+msgid "Every sign-in asks SK's OCSP responder whether the person's certificate is revoked. Production always enforces this."
+msgstr "Katrā pieteikšanās reizē SK OCSP atbildētājam tiek vaicāts, vai personas sertifikāts ir atsaukts. Produkcijas vidē tas vienmēr ir obligāti."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:133
+#, elixir-autogen, elixir-format
+msgid "A setting cannot be read right now. Reload the page in a moment."
+msgstr "Kādu iestatījumu pašlaik nevar nolasīt. Pēc brīža ielādējiet lapu vēlreiz."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:324
+#, elixir-autogen, elixir-format
+msgid "Download its certificate"
+msgstr "Lejupielādējiet tā sertifikātu"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1295
+#, elixir-autogen, elixir-format
+msgid "In the demo you can relax it. SK's demo answers \"revoked\" for an account of the demo app until its certificate is uploaded at demo.sk.ee/upload_cert: upload it, and use \"Off\" only when that does not help. It knows the test identities."
+msgstr "Demonstrācijas vidē to var atvieglot. SK demonstrācijas vide par demonstrācijas lietotnes kontu atbild „revoked” (atsaukts), kamēr tā sertifikāts nav augšupielādēts vietnē demo.sk.ee/upload_cert: augšupielādējiet to un izmantojiet „Izslēgts” tikai tad, ja tas nepalīdz. Testa identitātes tai ir zināmas."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:319
+#, elixir-autogen, elixir-format
+msgid "Install the Smart-ID demo app and register an account"
+msgstr "Instalējiet Smart-ID demonstrācijas lietotni un reģistrējiet kontu"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:215
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID is for Estonia and Lithuania, and \"Certificate countries\" has neither EE nor LT."
+msgstr "Mobile-ID ir paredzēts Igaunijai un Lietuvai, bet sarakstā „Sertifikātu valstis” nav ne EE, ne LT."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:306
+#, elixir-autogen, elixir-format
+msgid "Mobile-ID is the quickest: it confirms by itself after a few seconds."
+msgstr "Mobile-ID ir ātrākais: pēc dažām sekundēm apstiprinājums notiek pats."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:115
+#, elixir-autogen, elixir-format
+msgid "Not shown"
+msgstr "Netiek rādīts"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:311
+#, elixir-autogen, elixir-format
+msgid "Personal code"
+msgstr "Personas kods"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:308
+#, elixir-autogen, elixir-format
+msgid "Phone number"
+msgstr "Tālruņa numurs"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:163
+#, elixir-autogen, elixir-format
+msgid "Production is selected, but the contract of a method that is switched on cannot be used. The checklist says what is missing."
+msgstr "Ir izvēlēta produkcijas vide, bet kāda ieslēgta pieteikšanās veida līgums nav izmantojams. Kontrolsaraksts rāda, kā trūkst."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:139
+#, elixir-autogen, elixir-format
+msgid "Registration by this method is switched off."
+msgstr "Reģistrācija šādā veidā ir izslēgta."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:264
+#, elixir-autogen, elixir-format
+msgid "Settings → Users"
+msgstr "Settings → Users"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:114
+#, elixir-autogen, elixir-format
+msgid "Shown, but every attempt fails"
+msgstr "Tiek rādīts, bet katrs mēģinājums neizdodas"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:49
+#, elixir-autogen, elixir-format
+msgid "Sign-in and registration"
+msgstr "Pieteikšanās un reģistrācija"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:127
+#, elixir-autogen, elixir-format
+msgid "Sign-in by this method is switched off."
+msgstr "Pieteikšanās šādā veidā ir izslēgta."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:80
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1023
+#, elixir-autogen, elixir-format
+msgid "Smart-ID / Mobile-ID"
+msgstr "Smart-ID / Mobile-ID"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:315
+#, elixir-autogen, elixir-format
+msgid "Smart-ID needs the demo app on a phone, with an account registered in it, and SK's demo must know the certificate of that account:"
+msgstr "Smart-ID ir vajadzīga demonstrācijas lietotne tālrunī ar tajā reģistrētu kontu, un SK demonstrācijas videi jāzina šī konta sertifikāts:"
+
+#: lib/phoenix_kit_auth_smartid.ex:233
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:27
+#, elixir-autogen, elixir-format
+msgid "Status"
+msgstr "Statuss"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:327
+#, elixir-autogen, elixir-format
+msgid "Take the authentication certificate, not the signature one: both files have the same name."
+msgstr "Ņemiet autentifikācijas sertifikātu, nevis paraksta sertifikātu: abiem failiem ir vienāds nosaukums."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:245
+#, elixir-autogen, elixir-format
+msgid "The attempt is refused; the log has the reason."
+msgstr "Mēģinājums tiek noraidīts; iemesls ir žurnālā."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:201
+#, elixir-autogen, elixir-format
+msgid "The bundled certificates of SK's server cannot be read. Install the module again."
+msgstr "Komplektā iekļautos SK servera sertifikātus nevar nolasīt. Instalējiet moduli vēlreiz."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:242
+#, elixir-autogen, elixir-format
+msgid "The daily cap is 0, which lets nobody in."
+msgstr "Dienas limits ir 0, tāpēc neviens nevar pieteikties."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1221
+#, elixir-autogen, elixir-format
+msgid "The demo knows test identities only, which are public. Production needs everything below to be ready."
+msgstr "Demonstrācijas vide zina tikai testa identitātes, kas ir publiskas. Produkcijas videi jābūt gatavam visam, kas norādīts tālāk."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:187
+#, elixir-autogen, elixir-format
+msgid "The extra TLS pins (extra_tls_pins in the site's configuration) are not usable."
+msgstr "Papildu TLS piesaistes (extra_tls_pins vietnes konfigurācijā) nav izmantojamas."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:173
+#, elixir-autogen, elixir-format
+msgid "The identity key is missing or shorter than 32 bytes: set SMART_ID_IDENTITY_KEY and restart the site."
+msgstr "Identitātes atslēgas nav vai tā ir īsāka par 32 baitiem: iestatiet SMART_ID_IDENTITY_KEY un restartējiet vietni."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:125
+#, elixir-autogen, elixir-format
+msgid "The module is switched off, here or on the Modules page."
+msgstr "Modulis ir izslēgts šeit vai lapā „Modules”."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:222
+#, elixir-autogen, elixir-format
+msgid "The name of this host cannot be shown on the phone: it is too long or not a plain host name."
+msgstr "Šī resursdatora nosaukumu nevar parādīt tālrunī: tas ir pārāk garš vai nav vienkāršs resursdatora nosaukums."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:149
+#, elixir-autogen, elixir-format
+msgid "The site has no active Owner, and in the demo nobody can register before it has one (mix phoenix_kit.create_owner)."
+msgstr "Vietnei nav aktīva Īpašnieka, un demonstrācijas vidē līdz tam neviens nevar reģistrēties (mix phoenix_kit.create_owner)."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:156
+#, elixir-autogen, elixir-format
+msgid "The site has no active Owner, and nobody can register before it has one (mix phoenix_kit.create_owner)."
+msgstr "Vietnei nav aktīva Īpašnieka, un līdz tam neviens nevar reģistrēties (mix phoenix_kit.create_owner)."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:136
+#, elixir-autogen, elixir-format
+msgid "The site is closed for registration (\"Anyone can register\" is off)."
+msgstr "Vietne ir slēgta reģistrācijai (iestatījums „Anyone can register” ir izslēgts)."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:229
+#, elixir-autogen, elixir-format
+msgid "The site is not known to be served on this host. List every host of the site, this one too, in \"Hosts that show the button\"."
+msgstr "Nav zināms, ka vietne darbotos šajā resursdatorā. Ierakstiet visus vietnes resursdatorus, arī šo, sarakstā „Resursdatori, kuros rāda pogu”."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:142
+#, elixir-autogen, elixir-format
+msgid "The site registers organizations only, and this method makes accounts for persons."
+msgstr "Vietne reģistrē tikai organizācijas, bet šis veids izveido personu kontus."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:180
+#, elixir-autogen, elixir-format
+msgid "The site's encryption key for integrations does not work. It is set in the site's configuration."
+msgstr "Vietnes integrāciju šifrēšanas atslēga nedarbojas. To iestata vietnes konfigurācijā."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1218
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:170
+#, elixir-autogen, elixir-format
+msgid "The stored environment is not a known value. Select one again."
+msgstr "Saglabātā vide nav zināma vērtība. Izvēlieties vidi vēlreiz."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:130
+#, elixir-autogen, elixir-format
+msgid "This host is not in the list \"Hosts that show the button\"."
+msgstr "Šī resursdatora nav sarakstā „Resursdatori, kuros rāda pogu”."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:236
+#, elixir-autogen, elixir-format
+msgid "Today's sessions are used up. New ones are counted from midnight UTC, or raise the daily cap."
+msgstr "Šodienas sesijas ir izlietotas. Skaitīšana sākas no jauna pusnaktī pēc UTC, vai arī palieliniet dienas limitu."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:290
+#, elixir-autogen, elixir-format
+msgid "Try it"
+msgstr "Izmēģiniet"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:332
+#, elixir-autogen, elixir-format
+msgid "Upload the certificate and see \"Good\""
+msgstr "Augšupielādējiet sertifikātu un pārliecinieties, ka redzat „Good”"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1182
+#, elixir-autogen, elixir-format
+msgid "With registration on, the button is on the registration page too, and a person whose identity is connected to no account can create one."
+msgstr "Kad reģistrācija ir ieslēgta, poga ir arī reģistrācijas lapā, un persona, kuras identitāte nav savienota ne ar vienu kontu, var to izveidot."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:113
+#, elixir-autogen, elixir-format
+msgid "Works"
+msgstr "Darbojas"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:45
+#, elixir-autogen, elixir-format
+msgid "this page"
+msgstr "šī lapa"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:296
+#, elixir-autogen, elixir-format
+msgid "Open the log-in page in a private window: a signed-in visitor does not see the buttons."
+msgstr "Atveriet pieteikšanās lapu privātā logā: apmeklētājs, kurš ir pieteicies, pogas neredz."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:340
+#, elixir-autogen, elixir-format
+msgid "Until then every attempt is refused: SK's demo does not know this certificate. An account that is registered anew needs its own upload."
+msgstr "Līdz tam katrs mēģinājums tiek noraidīts: SK demonstrācijas vide šo sertifikātu nezina. No jauna reģistrēta konta sertifikāts jāaugšupielādē atsevišķi."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:194
+#, elixir-autogen, elixir-format
+msgid "No pinned certificate of SK's server is valid today. Update the module, or add the new certificate to the site's configuration."
+msgstr "Šodien nav derīgs neviens piesaistītais SK servera sertifikāts. Atjauniniet moduli vai pievienojiet jauno sertifikātu vietnes konfigurācijai."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:98
+#, elixir-autogen, elixir-format
+msgid "Accounts of: %{countries}."
+msgstr "Konti no valstīm: %{countries}."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:349
+#, elixir-autogen, elixir-format
+msgid "An identity that is new here is asked for an e-mail address. The link in the mail makes the account: it works for %{minutes} minutes, and only in the same browser."
+msgstr "Ja identitāte šeit ir jauna, tiek prasīta e-pasta adrese. Vēstulē esošā saite izveido kontu: tā darbojas %{minutes} minūtes un tikai tajā pašā pārlūkprogrammā."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:292
+#, elixir-autogen, elixir-format
+msgid "Nobody can sign in yet: first correct what the status above says."
+msgstr "Pagaidām neviens nevar pieteikties: vispirms novērsiet to, ko rāda statuss augstāk."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:351
+#, elixir-autogen, elixir-format
+msgid "Registration is not possible, so an identity that is new here ends at \"not connected\". Choose \"I already have an account\" there, sign in, and connect it in your profile."
+msgstr "Reģistrēties nav iespējams, tāpēc šeit jauna identitāte beidzas ar „nav savienots”. Izvēlieties tur „Man jau ir konts”, piesakieties un savienojiet to savā profilā."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:101
+#, elixir-autogen, elixir-format
+msgid "The accepted countries cannot be read right now."
+msgstr "Pieņemtās valstis pašlaik nevar nolasīt."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:208
+#, elixir-autogen, elixir-format
+msgid "The bundled certificates of SK that a person's certificate is checked against cannot be read. Install the module again."
+msgstr "Nevar nolasīt komplektā iekļautos SK sertifikātus, pēc kuriem pārbauda personas sertifikātu. Instalējiet moduli vēlreiz."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:303
+#, elixir-autogen, elixir-format
+msgid "Use an ordinary account or make a new one: an account that can open the admin area cannot use test identities."
+msgstr "Izmantojiet parastu kontu vai izveidojiet jaunu: konts, kas var atvērt administrēšanas sadaļu, nevar izmantot testa identitātes."
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:61
+#, elixir-autogen, elixir-format
+msgid "This is what the site can tell by itself: SK is not asked. The Owner can check SK's revocation service for production there:"
+msgstr "Tik daudz vietne var noteikt pati: SK netiek jautāts. SK atsaukšanas pakalpojumu produkcijas videi Īpašnieks var pārbaudīt šeit:"
+
+#: lib/phoenix_kit_auth_smartid/web/status_card.ex:337
+#, elixir-autogen, elixir-format
+msgid "That phone alone is enough: open this site on it and press \"Open Smart-ID app\" under the code."
+msgstr "Pietiek ar šo tālruni vien: atveriet tajā šo vietni un zem koda nospiediet „Atvērt Smart-ID lietotni”."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:345
+#, elixir-autogen, elixir-format
+msgid "Identity removed. The person is told if their notifications are on or mail reaches them."
+msgstr "Identitāte noņemta. Persona tiek informēta, ja tai ir ieslēgti paziņojumi vai to sasniedz e-pasta vēstule."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1043
+#, elixir-autogen, elixir-format
+msgid "Close"
+msgstr "Aizvērt"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1065
+#, elixir-autogen, elixir-format
+msgid "The database tables of this module are missing or out of date, so sign-in with Smart-ID and Mobile-ID does not work. Run mix phoenix_kit.update, then reload this page."
+msgstr "Šī moduļa datubāzes tabulu nav vai tās ir novecojušas, tāpēc pieteikšanās ar Smart-ID un Mobile-ID nedarbojas. Izpildiet mix phoenix_kit.update un pārlādējiet šo lapu."
+
+#: lib/phoenix_kit_auth_smartid.ex:256
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1487
+#, elixir-autogen, elixir-format
+msgid "Connected identities"
+msgstr "Savienotās identitātes"
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:680
+#, elixir-autogen, elixir-format
+msgid "Revocation checking can be changed only in the demo."
+msgstr "Atsaukšanas pārbaudi var mainīt tikai demonstrācijas vidē."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1174
+#, elixir-autogen, elixir-format
+msgid "Shows the Smart-ID button on the log-in page and the Smart-ID tab in profiles."
+msgstr "Rāda Smart-ID pogu pieteikšanās lapā un Smart-ID cilni profilos."
+
+#: lib/phoenix_kit_auth_smartid.ex:227
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1024
+#, elixir-autogen, elixir-format
+msgid "Sign in with Smart-ID: switches, limits and the identities connected to accounts."
+msgstr "Pieteikšanās ar Smart-ID: slēdži, limiti un kontiem savienotās identitātes."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1211
+#, elixir-autogen, elixir-format
+msgid "The contract of a method that is switched on cannot be used. The checklist says what is missing; or go back to demo. While identities connected in production exist, remove them first under \"Connected identities\" below (search by e-mail address)."
+msgstr "Kāda ieslēgta pieteikšanās veida līgums nav izmantojams. Kontrolsaraksts rāda, kā trūkst; vai atgriezieties demonstrācijas vidē. Ja ir produkcijas vidē savienotas identitātes, vispirms noņemiet tās zemāk, sadaļā „Savienotās identitātes” (meklēšana pēc e-pasta adreses)."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:674
+#, elixir-autogen, elixir-format
+msgid "The environment cannot be changed while identities connected in the other environment exist. Remove them first under \"Connected identities\" below (search by e-mail address)."
+msgstr "Vidi nevar mainīt, kamēr pastāv otrā vidē savienotas identitātes. Vispirms noņemiet tās zemāk, sadaļā „Savienotās identitātes” (meklēšana pēc e-pasta adreses)."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1302
+#, elixir-autogen, elixir-format
+msgid "This setting is for the demo. It cannot be changed while the site is in production."
+msgstr "Šis iestatījums ir paredzēts demonstrācijas videi. To nevar mainīt, kamēr vietne darbojas produkcijas vidē."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1489
+#, elixir-autogen, elixir-format
+msgid "Find an account by its e-mail address to see the identities connected to it and remove one. The person is then sent a notice on this site and an e-mail, where the site and their account allow them."
+msgstr "Atrodiet kontu pēc tā e-pasta adreses, lai redzētu tam savienotās identitātes un kādu noņemtu. Personai pēc tam nosūta paziņojumu šajā vietnē un e-pasta vēstuli, ja vietne un tās konts to atļauj."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1178
+#, elixir-autogen, elixir-format
+msgid "Shows the Mobile-ID button on the log-in page and the Mobile-ID option in profiles. Mobile-ID is a separate contract with SK; the demo needs none. Turning it on also lets every account connected with Smart-ID sign in by Mobile-ID, with the same personal code: a request goes to the phone number that is typed. About the first such sign-in the account holder is sent a notice on this site and an e-mail, where the site and their account allow them."
+msgstr "Rāda Mobile-ID pogu pieteikšanās lapā un Mobile-ID iespēju profilos. Mobile-ID ir atsevišķs līgums ar SK; demonstrācijas videi tāds nav vajadzīgs. Ieslēdzot šo iespēju, katrā ar Smart-ID savienotā kontā var pieteikties arī ar Mobile-ID, izmantojot to pašu personas kodu: pieprasījums tiek nosūtīts uz ievadīto tālruņa numuru. Par pirmo šādu pieteikšanos konta turētājam nosūta paziņojumu šajā vietnē un e-pasta vēstuli, ja vietne un viņa konts to atļauj."
+
+#: lib/phoenix_kit_auth_smartid/web/settings_live.ex:1568
+#, elixir-autogen, elixir-format
+msgid "The person will not be able to sign in with this identity any more, by Smart-ID or Mobile-ID. A notice on this site and an e-mail about the removal are sent to them, where the site and their account allow them."
+msgstr "Persona vairs nevarēs pieteikties ar šo identitāti ne ar Smart-ID, ne ar Mobile-ID. Par noņemšanu tai nosūta paziņojumu šajā vietnē un e-pasta vēstuli, ja vietne un tās konts to atļauj."
