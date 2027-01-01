@@ -542,12 +542,14 @@ defmodule PhoenixKitAuthSmartID.Web.LogSilenceTest do
 
       # What stays, and is core's: the account is made by core's own functions,
       # and its statements carry what they are given. Pinned, so that a new
-      # carrier (or one that goes away) shows.
+      # carrier (or one that goes away) shows. The UPDATE is the confirmation: core's
+      # proof of an address names the address.
       assert carrier_labels(log, address) == [
                "INSERT phoenix_kit_users",
                "SELECT phoenix_kit_users",
                "SELECT phoenix_kit_users",
-               "SELECT phoenix_kit_users"
+               "SELECT phoenix_kit_users",
+               "UPDATE phoenix_kit_users"
              ]
 
       assert carrier_labels(log, @given) == ["INSERT phoenix_kit_users"]

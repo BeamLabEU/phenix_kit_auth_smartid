@@ -69,9 +69,12 @@ defmodule PhoenixKitAuthSmartID.SignUp do
   a legitimate click be refused and spend the registration. The password is
   random and nobody is told it; the given name and surname are those of the
   VERIFIED identity (never anything a form sent); then the address is confirmed the way
-  core's magic-link registration does it (`Auth.admin_confirm_user/1` and the
+  core's magic-link registration does it (`Auth.confirm_magic_link_registration/1` and the
   welcome mail), since the person has just opened a link in that mailbox, then
-  the identity is linked. Any refusal rolls all of it back: nothing is created.
+  the identity is linked. That confirmation is also core's proof of the address
+  (`PhoenixKit.Users.Auth.email_proven?/2`), and an exclusive one: nobody but the holder of
+  the mailbox has had a way into the account. `Auth.admin_confirm_user/1` would record none.
+  Any refusal rolls all of it back: nothing is created.
   The link that led here is used up in the same transaction
   (`PhoenixKitAuthSmartID.Registrations.redeem/4`), so an error leaves it usable.
   Signing in is the caller's, after the commit
@@ -257,9 +260,10 @@ defmodule PhoenixKitAuthSmartID.SignUp do
 
   defp put_name(attrs, _key, _name), do: attrs
 
-  # As core's magic-link registration does: the click proved the mailbox.
+  # As core's magic-link registration does: the click proved the mailbox, and is recorded as
+  # that proof. An administrator's confirmation is none (core's `guides/email-proof.md`).
   defp confirm(user) do
-    with {:ok, confirmed} <- Auth.admin_confirm_user(user) do
+    with {:ok, confirmed} <- Auth.confirm_magic_link_registration(user) do
       WelcomeEmail.after_confirmation(confirmed)
       {:ok, confirmed}
     end

@@ -54,7 +54,8 @@ What is **stored** is smaller than what is processed:
 * The e-mail address typed by a person without an account is stored in the
   pending registration, in clear text, until the registration is finished or
   expires. When the person finishes, the address becomes the account's e-mail
-  address in the site's own user table, which is outside this module.
+  address in the site's own user table, which is outside this module. PhoenixKit
+  notes there too that the person proved the address by the link, and when.
 * The session secrets and the Web2App return address of an attempt are stored
   encrypted with the site's integrations encryption key.
 * A **browser binding**, a random value without meaning, is kept in the person's

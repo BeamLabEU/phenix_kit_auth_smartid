@@ -1028,6 +1028,20 @@ defmodule PhoenixKitAuthSmartID.Web.RegisterControllerTest do
       assert user.hashed_password
     end
 
+    # `confirmed_at` alone is what an administrator sets too, and core does not take it for a
+    # proof: whoever asks `Auth.email_proven?/2` would turn these accounts away.
+    test "the click is core's proof of the address, as in its magic-link registration" do
+      state = reach_form()
+      {token, address, _mail} = asked_for_link(state)
+
+      open_link(state.conn, token)
+
+      user = Auth.get_user_by_email(address)
+      assert Auth.email_proven?(user)
+
+      assert %{method: "magic_link_registration", exclusive: true} = Auth.email_proof(user)
+    end
+
     test "does it in the default case with no return_to" do
       state = reach_form()
       {token, address, _mail} = asked_for_link(state)
