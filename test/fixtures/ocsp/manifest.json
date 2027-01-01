@@ -1,0 +1,82 @@
+{
+ "_comment": "Real answers of SK's OCSP responders (AIA, free of charge), recorded 2026-12-20 and 2026-12-23 with this module's own request: the request, the response and the clock at receipt. Public data only: demo certificates of SK's test persons, and serials that SK never issued.",
+ "cases": [
+  {
+   "environment": "demo",
+   "leaf": true,
+   "method": "smart_id",
+   "name": "demo_smart_id_good",
+   "nonce": "b4c700443f0971bbf6cceb725aedd650",
+   "received_at": "2026-12-20T14:02:03.970815Z",
+   "serial": "795B18C9AC8D7FFAB15D93C14FE3A539",
+   "url": "http://aia.demo.sk.ee/eidq2024e",
+   "issuer": "demo/test_eid_q_2024e.pem"
+  },
+  {
+   "environment": "demo",
+   "leaf": true,
+   "method": "mobile_id",
+   "name": "demo_mobile_id_rsa_eidq2021e",
+   "nonce": "163e6d9da6c2c80ed7c2e0e3407bf6bc",
+   "received_at": "2026-12-20T14:02:03.998364Z",
+   "serial": "628C4D4E98DFF9FA45F5826816ECDF5C",
+   "url": "http://aia.demo.sk.ee/eidq2021e",
+   "issuer": "mobile_id/demo/test_eid_q_2021e.pem"
+  },
+  {
+   "environment": "demo",
+   "leaf": true,
+   "method": "mobile_id",
+   "name": "demo_mobile_id_esteid2015",
+   "nonce": "84141fa27574370b200d8f53c97f1038",
+   "received_at": "2026-12-20T14:02:04.012442Z",
+   "serial": "19A3927DB4ED62598F2F84AF29908D11",
+   "url": "http://aia.demo.sk.ee/esteid2015",
+   "issuer": "mobile_id/demo/test_esteid_sk_2015.pem"
+  },
+  {
+   "environment": "demo",
+   "leaf": true,
+   "method": "mobile_id",
+   "name": "demo_mobile_id_eid2016",
+   "nonce": "4978fa2bf4945a718304005813d5ba2a",
+   "received_at": "2026-12-20T14:02:04.027089Z",
+   "serial": "6D9194824526FD876255221A7F5DC6FB",
+   "url": "http://aia.demo.sk.ee/eid2016",
+   "issuer": "mobile_id/demo/test_eid_sk_2016.pem"
+  },
+  {
+   "environment": "demo",
+   "leaf": false,
+   "method": "smart_id",
+   "name": "demo_smart_id_unknown_serial",
+   "nonce": "fabddd4a79dc0999ae475d1d627a6d0f",
+   "received_at": "2026-12-23T00:11:26.126029Z",
+   "serial": "5E7BCC83FFAEC193A55B3A7867FAE098",
+   "url": "http://aia.demo.sk.ee/eidq2024e",
+   "issuer": "demo/test_eid_q_2024e.pem"
+  },
+  {
+   "environment": "prod",
+   "leaf": false,
+   "method": "smart_id",
+   "name": "prod_smart_id_unknown_serial",
+   "nonce": "4820db67a50b8b1a9a28cddd36da2e20",
+   "received_at": "2026-12-20T14:02:04.041457Z",
+   "serial": "7E57",
+   "url": "http://aia.sk.ee/eidq2024e",
+   "issuer": "prod/eid_q_2024e.pem"
+  },
+  {
+   "environment": "prod",
+   "leaf": false,
+   "method": "mobile_id",
+   "name": "prod_mobile_id_unknown_serial",
+   "nonce": "3e824d2620d6ba27f5b6b41e24716000",
+   "received_at": "2026-12-20T14:02:04.051344Z",
+   "serial": "7E57",
+   "url": "http://aia.sk.ee/eidq2021e",
+   "issuer": "mobile_id/prod/eid_q_2021e.pem"
+  }
+ ]
+}

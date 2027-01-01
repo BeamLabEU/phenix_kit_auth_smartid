@@ -1,0 +1,13 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/tmp/
+erl_crash.dump
+*.ez
+phoenix_kit_auth_smartid-*.tar
+*.plt
+priv/plts/
+*.log
+.elixir_ls/
+.expert/
